@@ -1,0 +1,544 @@
+date,store_location,qty
+2025-01-01,Astoria,277
+2025-01-02,Astoria,301
+2025-01-03,Astoria,287
+2025-01-04,Astoria,262
+2025-01-05,Astoria,285
+2025-01-06,Astoria,224
+2025-01-07,Astoria,257
+2025-01-08,Astoria,227
+2025-01-09,Astoria,208
+2025-01-10,Astoria,305
+2025-01-11,Astoria,229
+2025-01-12,Astoria,206
+2025-01-13,Astoria,246
+2025-01-14,Astoria,213
+2025-01-15,Astoria,365
+2025-01-16,Astoria,319
+2025-01-17,Astoria,297
+2025-01-18,Astoria,295
+2025-01-19,Astoria,313
+2025-01-20,Astoria,215
+2025-01-21,Astoria,265
+2025-01-22,Astoria,240
+2025-01-23,Astoria,292
+2025-01-24,Astoria,292
+2025-01-25,Astoria,314
+2025-01-26,Astoria,308
+2025-01-27,Astoria,273
+2025-01-28,Astoria,244
+2025-01-29,Astoria,261
+2025-01-30,Astoria,242
+2025-01-31,Astoria,219
+2025-02-01,Astoria,272
+2025-02-02,Astoria,302
+2025-02-03,Astoria,301
+2025-02-04,Astoria,271
+2025-02-05,Astoria,283
+2025-02-06,Astoria,209
+2025-02-07,Astoria,255
+2025-02-08,Astoria,263
+2025-02-09,Astoria,225
+2025-02-10,Astoria,297
+2025-02-11,Astoria,212
+2025-02-12,Astoria,207
+2025-02-13,Astoria,212
+2025-02-14,Astoria,210
+2025-02-15,Astoria,375
+2025-02-16,Astoria,341
+2025-02-17,Astoria,298
+2025-02-18,Astoria,297
+2025-02-19,Astoria,342
+2025-02-20,Astoria,209
+2025-02-21,Astoria,238
+2025-02-22,Astoria,334
+2025-02-23,Astoria,283
+2025-02-24,Astoria,303
+2025-02-25,Astoria,266
+2025-02-26,Astoria,337
+2025-02-27,Astoria,301
+2025-02-28,Astoria,275
+2025-03-01,Astoria,328
+2025-03-02,Astoria,352
+2025-03-03,Astoria,371
+2025-03-04,Astoria,328
+2025-03-05,Astoria,355
+2025-03-06,Astoria,231
+2025-03-07,Astoria,293
+2025-03-08,Astoria,332
+2025-03-09,Astoria,249
+2025-03-10,Astoria,327
+2025-03-11,Astoria,295
+2025-03-12,Astoria,202
+2025-03-13,Astoria,282
+2025-03-14,Astoria,257
+2025-03-15,Astoria,398
+2025-03-16,Astoria,359
+2025-03-17,Astoria,408
+2025-03-18,Astoria,353
+2025-03-19,Astoria,392
+2025-03-20,Astoria,285
+2025-03-21,Astoria,236
+2025-03-22,Astoria,367
+2025-03-23,Astoria,328
+2025-03-24,Astoria,355
+2025-03-25,Astoria,337
+2025-03-26,Astoria,391
+2025-03-27,Astoria,360
+2025-03-28,Astoria,312
+2025-03-29,Astoria,317
+2025-03-30,Astoria,307
+2025-03-31,Astoria,292
+2025-04-01,Astoria,433
+2025-04-02,Astoria,430
+2025-04-03,Astoria,429
+2025-04-04,Astoria,371
+2025-04-05,Astoria,400
+2025-04-06,Astoria,318
+2025-04-07,Astoria,363
+2025-04-08,Astoria,444
+2025-04-09,Astoria,320
+2025-04-10,Astoria,416
+2025-04-11,Astoria,411
+2025-04-12,Astoria,287
+2025-04-13,Astoria,353
+2025-04-14,Astoria,322
+2025-04-15,Astoria,470
+2025-04-16,Astoria,451
+2025-04-17,Astoria,457
+2025-04-18,Astoria,453
+2025-04-19,Astoria,488
+2025-04-20,Astoria,294
+2025-04-21,Astoria,305
+2025-04-22,Astoria,414
+2025-04-23,Astoria,428
+2025-04-24,Astoria,490
+2025-04-25,Astoria,430
+2025-04-26,Astoria,461
+2025-04-27,Astoria,461
+2025-04-28,Astoria,386
+2025-04-29,Astoria,355
+2025-04-30,Astoria,386
+2025-05-01,Astoria,533
+2025-05-02,Astoria,564
+2025-05-03,Astoria,567
+2025-05-04,Astoria,547
+2025-05-05,Astoria,554
+2025-05-06,Astoria,414
+2025-05-07,Astoria,452
+2025-05-08,Astoria,546
+2025-05-09,Astoria,387
+2025-05-10,Astoria,550
+2025-05-11,Astoria,443
+2025-05-12,Astoria,362
+2025-05-13,Astoria,439
+2025-05-14,Astoria,417
+2025-05-15,Astoria,630
+2025-05-16,Astoria,623
+2025-05-17,Astoria,566
+2025-05-18,Astoria,566
+2025-05-19,Astoria,644
+2025-05-20,Astoria,423
+2025-05-21,Astoria,418
+2025-05-22,Astoria,582
+2025-05-23,Astoria,525
+2025-05-24,Astoria,605
+2025-05-25,Astoria,528
+2025-05-26,Astoria,591
+2025-05-27,Astoria,540
+2025-05-28,Astoria,531
+2025-05-29,Astoria,516
+2025-05-30,Astoria,539
+2025-05-31,Astoria,512
+2025-06-01,Astoria,583
+2025-06-02,Astoria,622
+2025-06-03,Astoria,616
+2025-06-04,Astoria,572
+2025-06-05,Astoria,595
+2025-06-06,Astoria,446
+2025-06-07,Astoria,494
+2025-06-08,Astoria,574
+2025-06-09,Astoria,433
+2025-06-10,Astoria,538
+2025-06-11,Astoria,524
+2025-06-12,Astoria,394
+2025-06-13,Astoria,480
+2025-06-14,Astoria,425
+2025-06-15,Astoria,661
+2025-06-16,Astoria,679
+2025-06-17,Astoria,618
+2025-06-18,Astoria,605
+2025-06-19,Astoria,688
+2025-06-20,Astoria,440
+2025-06-21,Astoria,438
+2025-06-22,Astoria,613
+2025-06-23,Astoria,594
+2025-06-24,Astoria,678
+2025-06-25,Astoria,568
+2025-06-26,Astoria,635
+2025-06-27,Astoria,598
+2025-06-28,Astoria,580
+2025-06-29,Astoria,585
+2025-06-30,Astoria,577
+2025-01-01,Hell's Kitchen,270
+2025-01-02,Hell's Kitchen,272
+2025-01-03,Hell's Kitchen,295
+2025-01-04,Hell's Kitchen,256
+2025-01-05,Hell's Kitchen,235
+2025-01-06,Hell's Kitchen,256
+2025-01-07,Hell's Kitchen,323
+2025-01-08,Hell's Kitchen,277
+2025-01-09,Hell's Kitchen,272
+2025-01-10,Hell's Kitchen,273
+2025-01-11,Hell's Kitchen,295
+2025-01-12,Hell's Kitchen,251
+2025-01-13,Hell's Kitchen,409
+2025-01-14,Hell's Kitchen,326
+2025-01-15,Hell's Kitchen,280
+2025-01-16,Hell's Kitchen,277
+2025-01-17,Hell's Kitchen,214
+2025-01-18,Hell's Kitchen,263
+2025-01-19,Hell's Kitchen,293
+2025-01-20,Hell's Kitchen,284
+2025-01-21,Hell's Kitchen,318
+2025-01-22,Hell's Kitchen,196
+2025-01-23,Hell's Kitchen,304
+2025-01-24,Hell's Kitchen,242
+2025-01-25,Hell's Kitchen,258
+2025-01-26,Hell's Kitchen,255
+2025-01-27,Hell's Kitchen,264
+2025-01-28,Hell's Kitchen,227
+2025-01-29,Hell's Kitchen,195
+2025-01-30,Hell's Kitchen,242
+2025-01-31,Hell's Kitchen,218
+2025-02-01,Hell's Kitchen,269
+2025-02-02,Hell's Kitchen,287
+2025-02-03,Hell's Kitchen,291
+2025-02-04,Hell's Kitchen,278
+2025-02-05,Hell's Kitchen,233
+2025-02-06,Hell's Kitchen,264
+2025-02-07,Hell's Kitchen,292
+2025-02-08,Hell's Kitchen,298
+2025-02-09,Hell's Kitchen,292
+2025-02-10,Hell's Kitchen,326
+2025-02-11,Hell's Kitchen,307
+2025-02-12,Hell's Kitchen,326
+2025-02-13,Hell's Kitchen,363
+2025-02-14,Hell's Kitchen,349
+2025-02-15,Hell's Kitchen,254
+2025-02-16,Hell's Kitchen,265
+2025-02-17,Hell's Kitchen,209
+2025-02-18,Hell's Kitchen,297
+2025-02-19,Hell's Kitchen,331
+2025-02-20,Hell's Kitchen,316
+2025-02-21,Hell's Kitchen,307
+2025-02-22,Hell's Kitchen,254
+2025-02-23,Hell's Kitchen,240
+2025-02-24,Hell's Kitchen,256
+2025-02-25,Hell's Kitchen,255
+2025-02-26,Hell's Kitchen,269
+2025-02-27,Hell's Kitchen,272
+2025-02-28,Hell's Kitchen,237
+2025-03-01,Hell's Kitchen,330
+2025-03-02,Hell's Kitchen,331
+2025-03-03,Hell's Kitchen,328
+2025-03-04,Hell's Kitchen,281
+2025-03-05,Hell's Kitchen,299
+2025-03-06,Hell's Kitchen,306
+2025-03-07,Hell's Kitchen,374
+2025-03-08,Hell's Kitchen,357
+2025-03-09,Hell's Kitchen,399
+2025-03-10,Hell's Kitchen,384
+2025-03-11,Hell's Kitchen,363
+2025-03-12,Hell's Kitchen,370
+2025-03-13,Hell's Kitchen,423
+2025-03-14,Hell's Kitchen,380
+2025-03-15,Hell's Kitchen,317
+2025-03-16,Hell's Kitchen,350
+2025-03-17,Hell's Kitchen,236
+2025-03-18,Hell's Kitchen,337
+2025-03-19,Hell's Kitchen,340
+2025-03-20,Hell's Kitchen,351
+2025-03-21,Hell's Kitchen,394
+2025-03-22,Hell's Kitchen,277
+2025-03-23,Hell's Kitchen,325
+2025-03-24,Hell's Kitchen,300
+2025-03-25,Hell's Kitchen,297
+2025-03-26,Hell's Kitchen,287
+2025-03-27,Hell's Kitchen,380
+2025-03-28,Hell's Kitchen,280
+2025-03-29,Hell's Kitchen,221
+2025-03-30,Hell's Kitchen,291
+2025-03-31,Hell's Kitchen,290
+2025-04-01,Hell's Kitchen,390
+2025-04-02,Hell's Kitchen,399
+2025-04-03,Hell's Kitchen,367
+2025-04-04,Hell's Kitchen,355
+2025-04-05,Hell's Kitchen,356
+2025-04-06,Hell's Kitchen,389
+2025-04-07,Hell's Kitchen,490
+2025-04-08,Hell's Kitchen,443
+2025-04-09,Hell's Kitchen,460
+2025-04-10,Hell's Kitchen,425
+2025-04-11,Hell's Kitchen,420
+2025-04-12,Hell's Kitchen,476
+2025-04-13,Hell's Kitchen,547
+2025-04-14,Hell's Kitchen,483
+2025-04-15,Hell's Kitchen,372
+2025-04-16,Hell's Kitchen,461
+2025-04-17,Hell's Kitchen,291
+2025-04-18,Hell's Kitchen,470
+2025-04-19,Hell's Kitchen,418
+2025-04-20,Hell's Kitchen,422
+2025-04-21,Hell's Kitchen,466
+2025-04-22,Hell's Kitchen,315
+2025-04-23,Hell's Kitchen,396
+2025-04-24,Hell's Kitchen,348
+2025-04-25,Hell's Kitchen,376
+2025-04-26,Hell's Kitchen,417
+2025-04-27,Hell's Kitchen,462
+2025-04-28,Hell's Kitchen,344
+2025-04-29,Hell's Kitchen,290
+2025-04-30,Hell's Kitchen,346
+2025-05-01,Hell's Kitchen,512
+2025-05-02,Hell's Kitchen,517
+2025-05-03,Hell's Kitchen,503
+2025-05-04,Hell's Kitchen,467
+2025-05-05,Hell's Kitchen,463
+2025-05-06,Hell's Kitchen,478
+2025-05-07,Hell's Kitchen,635
+2025-05-08,Hell's Kitchen,560
+2025-05-09,Hell's Kitchen,608
+2025-05-10,Hell's Kitchen,586
+2025-05-11,Hell's Kitchen,562
+2025-05-12,Hell's Kitchen,583
+2025-05-13,Hell's Kitchen,684
+2025-05-14,Hell's Kitchen,561
+2025-05-15,Hell's Kitchen,480
+2025-05-16,Hell's Kitchen,541
+2025-05-17,Hell's Kitchen,359
+2025-05-18,Hell's Kitchen,583
+2025-05-19,Hell's Kitchen,561
+2025-05-20,Hell's Kitchen,568
+2025-05-21,Hell's Kitchen,605
+2025-05-22,Hell's Kitchen,442
+2025-05-23,Hell's Kitchen,544
+2025-05-24,Hell's Kitchen,444
+2025-05-25,Hell's Kitchen,456
+2025-05-26,Hell's Kitchen,451
+2025-05-27,Hell's Kitchen,582
+2025-05-28,Hell's Kitchen,404
+2025-05-29,Hell's Kitchen,363
+2025-05-30,Hell's Kitchen,426
+2025-05-31,Hell's Kitchen,416
+2025-06-01,Hell's Kitchen,582
+2025-06-02,Hell's Kitchen,555
+2025-06-03,Hell's Kitchen,522
+2025-06-04,Hell's Kitchen,529
+2025-06-05,Hell's Kitchen,495
+2025-06-06,Hell's Kitchen,533
+2025-06-07,Hell's Kitchen,652
+2025-06-08,Hell's Kitchen,623
+2025-06-09,Hell's Kitchen,693
+2025-06-10,Hell's Kitchen,612
+2025-06-11,Hell's Kitchen,636
+2025-06-12,Hell's Kitchen,644
+2025-06-13,Hell's Kitchen,769
+2025-06-14,Hell's Kitchen,672
+2025-06-15,Hell's Kitchen,549
+2025-06-16,Hell's Kitchen,597
+2025-06-17,Hell's Kitchen,397
+2025-06-18,Hell's Kitchen,638
+2025-06-19,Hell's Kitchen,624
+2025-06-20,Hell's Kitchen,575
+2025-06-21,Hell's Kitchen,671
+2025-06-22,Hell's Kitchen,469
+2025-06-23,Hell's Kitchen,570
+2025-06-24,Hell's Kitchen,511
+2025-06-25,Hell's Kitchen,527
+2025-06-26,Hell's Kitchen,528
+2025-06-27,Hell's Kitchen,594
+2025-06-28,Hell's Kitchen,459
+2025-06-29,Hell's Kitchen,420
+2025-06-30,Hell's Kitchen,478
+2025-01-01,Lower Manhattan,255
+2025-01-02,Lower Manhattan,217
+2025-01-03,Lower Manhattan,241
+2025-01-04,Lower Manhattan,208
+2025-01-05,Lower Manhattan,258
+2025-01-06,Lower Manhattan,256
+2025-01-07,Lower Manhattan,219
+2025-01-08,Lower Manhattan,302
+2025-01-09,Lower Manhattan,262
+2025-01-10,Lower Manhattan,277
+2025-01-11,Lower Manhattan,258
+2025-01-12,Lower Manhattan,302
+2025-01-13,Lower Manhattan,295
+2025-01-14,Lower Manhattan,232
+2025-01-15,Lower Manhattan,282
+2025-01-16,Lower Manhattan,259
+2025-01-17,Lower Manhattan,251
+2025-01-18,Lower Manhattan,269
+2025-01-19,Lower Manhattan,252
+2025-01-20,Lower Manhattan,268
+2025-01-21,Lower Manhattan,295
+2025-01-22,Lower Manhattan,332
+2025-01-23,Lower Manhattan,289
+2025-01-24,Lower Manhattan,349
+2025-01-25,Lower Manhattan,334
+2025-01-26,Lower Manhattan,324
+2025-01-27,Lower Manhattan,349
+2025-01-28,Lower Manhattan,201
+2025-01-29,Lower Manhattan,196
+2025-01-30,Lower Manhattan,209
+2025-01-31,Lower Manhattan,208
+2025-02-01,Lower Manhattan,255
+2025-02-02,Lower Manhattan,225
+2025-02-03,Lower Manhattan,242
+2025-02-04,Lower Manhattan,285
+2025-02-05,Lower Manhattan,232
+2025-02-06,Lower Manhattan,239
+2025-02-07,Lower Manhattan,222
+2025-02-08,Lower Manhattan,283
+2025-02-09,Lower Manhattan,244
+2025-02-10,Lower Manhattan,295
+2025-02-11,Lower Manhattan,265
+2025-02-12,Lower Manhattan,339
+2025-02-13,Lower Manhattan,329
+2025-02-14,Lower Manhattan,237
+2025-02-15,Lower Manhattan,249
+2025-02-16,Lower Manhattan,266
+2025-02-17,Lower Manhattan,229
+2025-02-18,Lower Manhattan,233
+2025-02-19,Lower Manhattan,275
+2025-02-20,Lower Manhattan,336
+2025-02-21,Lower Manhattan,276
+2025-02-22,Lower Manhattan,323
+2025-02-23,Lower Manhattan,311
+2025-02-24,Lower Manhattan,373
+2025-02-25,Lower Manhattan,367
+2025-02-26,Lower Manhattan,299
+2025-02-27,Lower Manhattan,434
+2025-02-28,Lower Manhattan,232
+2025-03-01,Lower Manhattan,310
+2025-03-02,Lower Manhattan,280
+2025-03-03,Lower Manhattan,311
+2025-03-04,Lower Manhattan,288
+2025-03-05,Lower Manhattan,298
+2025-03-06,Lower Manhattan,299
+2025-03-07,Lower Manhattan,216
+2025-03-08,Lower Manhattan,350
+2025-03-09,Lower Manhattan,335
+2025-03-10,Lower Manhattan,340
+2025-03-11,Lower Manhattan,344
+2025-03-12,Lower Manhattan,375
+2025-03-13,Lower Manhattan,405
+2025-03-14,Lower Manhattan,281
+2025-03-15,Lower Manhattan,285
+2025-03-16,Lower Manhattan,328
+2025-03-17,Lower Manhattan,298
+2025-03-18,Lower Manhattan,311
+2025-03-19,Lower Manhattan,256
+2025-03-20,Lower Manhattan,352
+2025-03-21,Lower Manhattan,319
+2025-03-22,Lower Manhattan,370
+2025-03-23,Lower Manhattan,387
+2025-03-24,Lower Manhattan,456
+2025-03-25,Lower Manhattan,416
+2025-03-26,Lower Manhattan,360
+2025-03-27,Lower Manhattan,437
+2025-03-28,Lower Manhattan,305
+2025-03-29,Lower Manhattan,274
+2025-03-30,Lower Manhattan,319
+2025-03-31,Lower Manhattan,304
+2025-04-01,Lower Manhattan,375
+2025-04-02,Lower Manhattan,327
+2025-04-03,Lower Manhattan,366
+2025-04-04,Lower Manhattan,360
+2025-04-05,Lower Manhattan,380
+2025-04-06,Lower Manhattan,346
+2025-04-07,Lower Manhattan,280
+2025-04-08,Lower Manhattan,440
+2025-04-09,Lower Manhattan,377
+2025-04-10,Lower Manhattan,445
+2025-04-11,Lower Manhattan,406
+2025-04-12,Lower Manhattan,476
+2025-04-13,Lower Manhattan,394
+2025-04-14,Lower Manhattan,309
+2025-04-15,Lower Manhattan,403
+2025-04-16,Lower Manhattan,426
+2025-04-17,Lower Manhattan,369
+2025-04-18,Lower Manhattan,352
+2025-04-19,Lower Manhattan,364
+2025-04-20,Lower Manhattan,461
+2025-04-21,Lower Manhattan,435
+2025-04-22,Lower Manhattan,509
+2025-04-23,Lower Manhattan,482
+2025-04-24,Lower Manhattan,504
+2025-04-25,Lower Manhattan,529
+2025-04-26,Lower Manhattan,518
+2025-04-27,Lower Manhattan,554
+2025-04-28,Lower Manhattan,369
+2025-04-29,Lower Manhattan,309
+2025-04-30,Lower Manhattan,384
+2025-05-01,Lower Manhattan,470
+2025-05-02,Lower Manhattan,414
+2025-05-03,Lower Manhattan,453
+2025-05-04,Lower Manhattan,469
+2025-05-05,Lower Manhattan,490
+2025-05-06,Lower Manhattan,472
+2025-05-07,Lower Manhattan,357
+2025-05-08,Lower Manhattan,588
+2025-05-09,Lower Manhattan,480
+2025-05-10,Lower Manhattan,507
+2025-05-11,Lower Manhattan,507
+2025-05-12,Lower Manhattan,548
+2025-05-13,Lower Manhattan,594
+2025-05-14,Lower Manhattan,461
+2025-05-15,Lower Manhattan,500
+2025-05-16,Lower Manhattan,493
+2025-05-17,Lower Manhattan,510
+2025-05-18,Lower Manhattan,510
+2025-05-19,Lower Manhattan,497
+2025-05-20,Lower Manhattan,602
+2025-05-21,Lower Manhattan,544
+2025-05-22,Lower Manhattan,705
+2025-05-23,Lower Manhattan,572
+2025-05-24,Lower Manhattan,633
+2025-05-25,Lower Manhattan,629
+2025-05-26,Lower Manhattan,619
+2025-05-27,Lower Manhattan,693
+2025-05-28,Lower Manhattan,467
+2025-05-29,Lower Manhattan,391
+2025-05-30,Lower Manhattan,500
+2025-05-31,Lower Manhattan,500
+2025-06-01,Lower Manhattan,511
+2025-06-02,Lower Manhattan,465
+2025-06-03,Lower Manhattan,516
+2025-06-04,Lower Manhattan,518
+2025-06-05,Lower Manhattan,487
+2025-06-06,Lower Manhattan,515
+2025-06-07,Lower Manhattan,390
+2025-06-08,Lower Manhattan,591
+2025-06-09,Lower Manhattan,556
+2025-06-10,Lower Manhattan,558
+2025-06-11,Lower Manhattan,543
+2025-06-12,Lower Manhattan,636
+2025-06-13,Lower Manhattan,689
+2025-06-14,Lower Manhattan,511
+2025-06-15,Lower Manhattan,518
+2025-06-16,Lower Manhattan,548
+2025-06-17,Lower Manhattan,537
+2025-06-18,Lower Manhattan,537
+2025-06-19,Lower Manhattan,546
+2025-06-20,Lower Manhattan,629
+2025-06-21,Lower Manhattan,586
+2025-06-22,Lower Manhattan,688
+2025-06-23,Lower Manhattan,631
+2025-06-24,Lower Manhattan,657
+2025-06-25,Lower Manhattan,707
+2025-06-26,Lower Manhattan,674
+2025-06-27,Lower Manhattan,770
+2025-06-28,Lower Manhattan,492
+2025-06-29,Lower Manhattan,424
+2025-06-30,Lower Manhattan,535

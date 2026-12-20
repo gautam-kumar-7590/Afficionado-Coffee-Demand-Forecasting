@@ -1,0 +1,19 @@
+Model,Store,MAE,RMSE,MAPE %
+Naive,Astoria,254.31,324.76,13.24
+Naive,Hell's Kitchen,539.17,612.47,26.68
+Naive,Lower Manhattan,257.31,324.79,13.48
+MA7,Astoria,253.54,324.03,13.2
+MA7,Hell's Kitchen,485.85,563.27,23.89
+MA7,Lower Manhattan,228.93,286.69,12.58
+Holt,Astoria,214.82,274.8,11.98
+Holt,Hell's Kitchen,486.33,562.15,23.98
+Holt,Lower Manhattan,210.3,266.34,11.72
+ARIMA,Astoria,218.2,275.33,12.22
+ARIMA,Hell's Kitchen,483.49,559.38,23.84
+ARIMA,Lower Manhattan,217.83,266.64,12.78
+Prophet,Astoria,248.33,298.91,14.3
+Prophet,Hell's Kitchen,265.01,322.48,14.03
+Prophet,Lower Manhattan,231.6,291.7,13.99
+GradBoost,Astoria,264.29,341.09,13.68
+GradBoost,Hell's Kitchen,575.79,648.23,28.61
+GradBoost,Lower Manhattan,272.03,335.71,14.84

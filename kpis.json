@@ -1,0 +1,29 @@
+{
+  "Astoria": {
+    "forecast_total": 59977.0,
+    "avg_per_day": 1999.0,
+    "interval_low": 50937.0,
+    "interval_high": 69139.0,
+    "validated_mape": 13.1,
+    "forecast_accuracy": 86.9,
+    "peak_capture_pct": 46.7
+  },
+  "Hell's Kitchen": {
+    "forecast_total": 62785.0,
+    "avg_per_day": 2093.0,
+    "interval_low": 53327.0,
+    "interval_high": 72122.0,
+    "validated_mape": 17.1,
+    "forecast_accuracy": 82.9,
+    "peak_capture_pct": 60.0
+  },
+  "Lower Manhattan": {
+    "forecast_total": 55480.0,
+    "avg_per_day": 1849.0,
+    "interval_low": 42294.0,
+    "interval_high": 68712.0,
+    "validated_mape": 14.6,
+    "forecast_accuracy": 85.4,
+    "peak_capture_pct": 51.1
+  }
+}

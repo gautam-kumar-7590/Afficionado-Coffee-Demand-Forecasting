@@ -1,0 +1,451 @@
+date,store_location,model,forecast
+2025-07-01,Astoria,Holt,1914.27
+2025-07-02,Astoria,Holt,1920.13
+2025-07-03,Astoria,Holt,1925.99
+2025-07-04,Astoria,Holt,1931.85
+2025-07-05,Astoria,Holt,1937.71
+2025-07-06,Astoria,Holt,1943.57
+2025-07-07,Astoria,Holt,1949.43
+2025-07-08,Astoria,Holt,1955.29
+2025-07-09,Astoria,Holt,1961.15
+2025-07-10,Astoria,Holt,1967.01
+2025-07-11,Astoria,Holt,1972.87
+2025-07-12,Astoria,Holt,1978.73
+2025-07-13,Astoria,Holt,1984.59
+2025-07-14,Astoria,Holt,1990.45
+2025-07-15,Astoria,Holt,1996.31
+2025-07-16,Astoria,Holt,2002.17
+2025-07-17,Astoria,Holt,2008.03
+2025-07-18,Astoria,Holt,2013.89
+2025-07-19,Astoria,Holt,2019.75
+2025-07-20,Astoria,Holt,2025.61
+2025-07-21,Astoria,Holt,2031.47
+2025-07-22,Astoria,Holt,2037.33
+2025-07-23,Astoria,Holt,2043.19
+2025-07-24,Astoria,Holt,2049.05
+2025-07-25,Astoria,Holt,2054.91
+2025-07-26,Astoria,Holt,2060.77
+2025-07-27,Astoria,Holt,2066.63
+2025-07-28,Astoria,Holt,2072.49
+2025-07-29,Astoria,Holt,2078.35
+2025-07-30,Astoria,Holt,2084.21
+2025-07-01,Astoria,ARIMA,1888.91
+2025-07-02,Astoria,ARIMA,1921.88
+2025-07-03,Astoria,ARIMA,1937.74
+2025-07-04,Astoria,ARIMA,1947.52
+2025-07-05,Astoria,ARIMA,1955.15
+2025-07-06,Astoria,ARIMA,1962.02
+2025-07-07,Astoria,ARIMA,1968.63
+2025-07-08,Astoria,ARIMA,1975.13
+2025-07-09,Astoria,ARIMA,1981.6
+2025-07-10,Astoria,ARIMA,1988.06
+2025-07-11,Astoria,ARIMA,1994.52
+2025-07-12,Astoria,ARIMA,2000.97
+2025-07-13,Astoria,ARIMA,2007.42
+2025-07-14,Astoria,ARIMA,2013.87
+2025-07-15,Astoria,ARIMA,2020.33
+2025-07-16,Astoria,ARIMA,2026.78
+2025-07-17,Astoria,ARIMA,2033.23
+2025-07-18,Astoria,ARIMA,2039.69
+2025-07-19,Astoria,ARIMA,2046.14
+2025-07-20,Astoria,ARIMA,2052.59
+2025-07-21,Astoria,ARIMA,2059.04
+2025-07-22,Astoria,ARIMA,2065.5
+2025-07-23,Astoria,ARIMA,2071.95
+2025-07-24,Astoria,ARIMA,2078.4
+2025-07-25,Astoria,ARIMA,2084.85
+2025-07-26,Astoria,ARIMA,2091.31
+2025-07-27,Astoria,ARIMA,2097.76
+2025-07-28,Astoria,ARIMA,2104.21
+2025-07-29,Astoria,ARIMA,2110.66
+2025-07-30,Astoria,ARIMA,2117.12
+2025-07-01,Astoria,MA7,1873.34
+2025-07-02,Astoria,MA7,1873.34
+2025-07-03,Astoria,MA7,1873.34
+2025-07-04,Astoria,MA7,1873.34
+2025-07-05,Astoria,MA7,1873.34
+2025-07-06,Astoria,MA7,1873.34
+2025-07-07,Astoria,MA7,1873.34
+2025-07-08,Astoria,MA7,1873.34
+2025-07-09,Astoria,MA7,1873.34
+2025-07-10,Astoria,MA7,1873.34
+2025-07-11,Astoria,MA7,1873.34
+2025-07-12,Astoria,MA7,1873.34
+2025-07-13,Astoria,MA7,1873.34
+2025-07-14,Astoria,MA7,1873.34
+2025-07-15,Astoria,MA7,1873.34
+2025-07-16,Astoria,MA7,1873.34
+2025-07-17,Astoria,MA7,1873.34
+2025-07-18,Astoria,MA7,1873.34
+2025-07-19,Astoria,MA7,1873.34
+2025-07-20,Astoria,MA7,1873.34
+2025-07-21,Astoria,MA7,1873.34
+2025-07-22,Astoria,MA7,1873.34
+2025-07-23,Astoria,MA7,1873.34
+2025-07-24,Astoria,MA7,1873.34
+2025-07-25,Astoria,MA7,1873.34
+2025-07-26,Astoria,MA7,1873.34
+2025-07-27,Astoria,MA7,1873.34
+2025-07-28,Astoria,MA7,1873.34
+2025-07-29,Astoria,MA7,1873.34
+2025-07-30,Astoria,MA7,1873.34
+2025-07-01,Astoria,Prophet,1963.6
+2025-07-02,Astoria,Prophet,1973.75
+2025-07-03,Astoria,Prophet,2018.61
+2025-07-04,Astoria,Prophet,1938.64
+2025-07-05,Astoria,Prophet,2033.27
+2025-07-06,Astoria,Prophet,2030.48
+2025-07-07,Astoria,Prophet,2006.0
+2025-07-08,Astoria,Prophet,2020.14
+2025-07-09,Astoria,Prophet,2030.28
+2025-07-10,Astoria,Prophet,2075.15
+2025-07-11,Astoria,Prophet,1995.18
+2025-07-12,Astoria,Prophet,2089.81
+2025-07-13,Astoria,Prophet,2087.02
+2025-07-14,Astoria,Prophet,2062.53
+2025-07-15,Astoria,Prophet,2076.68
+2025-07-16,Astoria,Prophet,2086.82
+2025-07-17,Astoria,Prophet,2131.69
+2025-07-18,Astoria,Prophet,2051.72
+2025-07-19,Astoria,Prophet,2146.35
+2025-07-20,Astoria,Prophet,2143.55
+2025-07-21,Astoria,Prophet,2119.07
+2025-07-22,Astoria,Prophet,2133.21
+2025-07-23,Astoria,Prophet,2143.36
+2025-07-24,Astoria,Prophet,2188.22
+2025-07-25,Astoria,Prophet,2108.25
+2025-07-26,Astoria,Prophet,2202.88
+2025-07-27,Astoria,Prophet,2200.09
+2025-07-28,Astoria,Prophet,2175.61
+2025-07-29,Astoria,Prophet,2189.75
+2025-07-30,Astoria,Prophet,2199.89
+2025-07-01,Astoria,GradBoost,1968.39
+2025-07-02,Astoria,GradBoost,1794.34
+2025-07-03,Astoria,GradBoost,1835.16
+2025-07-04,Astoria,GradBoost,1592.17
+2025-07-05,Astoria,GradBoost,1781.92
+2025-07-06,Astoria,GradBoost,1652.05
+2025-07-07,Astoria,GradBoost,1743.04
+2025-07-08,Astoria,GradBoost,1806.17
+2025-07-09,Astoria,GradBoost,1692.92
+2025-07-10,Astoria,GradBoost,1382.35
+2025-07-11,Astoria,GradBoost,1545.9
+2025-07-12,Astoria,GradBoost,1861.13
+2025-07-13,Astoria,GradBoost,1751.44
+2025-07-14,Astoria,GradBoost,1702.17
+2025-07-15,Astoria,GradBoost,1509.92
+2025-07-16,Astoria,GradBoost,1668.01
+2025-07-17,Astoria,GradBoost,1681.72
+2025-07-18,Astoria,GradBoost,1688.41
+2025-07-19,Astoria,GradBoost,1761.74
+2025-07-20,Astoria,GradBoost,1661.12
+2025-07-21,Astoria,GradBoost,1676.01
+2025-07-22,Astoria,GradBoost,1656.74
+2025-07-23,Astoria,GradBoost,1687.86
+2025-07-24,Astoria,GradBoost,1687.86
+2025-07-25,Astoria,GradBoost,1672.75
+2025-07-26,Astoria,GradBoost,1734.09
+2025-07-27,Astoria,GradBoost,1522.49
+2025-07-28,Astoria,GradBoost,1646.38
+2025-07-29,Astoria,GradBoost,1790.27
+2025-07-30,Astoria,GradBoost,1711.73
+2025-07-01,Hell's Kitchen,Holt,1671.66
+2025-07-02,Hell's Kitchen,Holt,1676.28
+2025-07-03,Hell's Kitchen,Holt,1680.89
+2025-07-04,Hell's Kitchen,Holt,1685.5
+2025-07-05,Hell's Kitchen,Holt,1690.11
+2025-07-06,Hell's Kitchen,Holt,1694.72
+2025-07-07,Hell's Kitchen,Holt,1699.33
+2025-07-08,Hell's Kitchen,Holt,1703.95
+2025-07-09,Hell's Kitchen,Holt,1708.56
+2025-07-10,Hell's Kitchen,Holt,1713.17
+2025-07-11,Hell's Kitchen,Holt,1717.78
+2025-07-12,Hell's Kitchen,Holt,1722.39
+2025-07-13,Hell's Kitchen,Holt,1727.0
+2025-07-14,Hell's Kitchen,Holt,1731.62
+2025-07-15,Hell's Kitchen,Holt,1736.23
+2025-07-16,Hell's Kitchen,Holt,1740.84
+2025-07-17,Hell's Kitchen,Holt,1745.45
+2025-07-18,Hell's Kitchen,Holt,1750.06
+2025-07-19,Hell's Kitchen,Holt,1754.68
+2025-07-20,Hell's Kitchen,Holt,1759.29
+2025-07-21,Hell's Kitchen,Holt,1763.9
+2025-07-22,Hell's Kitchen,Holt,1768.51
+2025-07-23,Hell's Kitchen,Holt,1773.12
+2025-07-24,Hell's Kitchen,Holt,1777.73
+2025-07-25,Hell's Kitchen,Holt,1782.35
+2025-07-26,Hell's Kitchen,Holt,1786.96
+2025-07-27,Hell's Kitchen,Holt,1791.57
+2025-07-28,Hell's Kitchen,Holt,1796.18
+2025-07-29,Hell's Kitchen,Holt,1800.79
+2025-07-30,Hell's Kitchen,Holt,1805.4
+2025-07-01,Hell's Kitchen,ARIMA,1687.48
+2025-07-02,Hell's Kitchen,ARIMA,1682.68
+2025-07-03,Hell's Kitchen,ARIMA,1686.96
+2025-07-04,Hell's Kitchen,ARIMA,1691.64
+2025-07-05,Hell's Kitchen,ARIMA,1696.33
+2025-07-06,Hell's Kitchen,ARIMA,1701.02
+2025-07-07,Hell's Kitchen,ARIMA,1705.72
+2025-07-08,Hell's Kitchen,ARIMA,1710.41
+2025-07-09,Hell's Kitchen,ARIMA,1715.1
+2025-07-10,Hell's Kitchen,ARIMA,1719.8
+2025-07-11,Hell's Kitchen,ARIMA,1724.49
+2025-07-12,Hell's Kitchen,ARIMA,1729.18
+2025-07-13,Hell's Kitchen,ARIMA,1733.87
+2025-07-14,Hell's Kitchen,ARIMA,1738.57
+2025-07-15,Hell's Kitchen,ARIMA,1743.26
+2025-07-16,Hell's Kitchen,ARIMA,1747.95
+2025-07-17,Hell's Kitchen,ARIMA,1752.65
+2025-07-18,Hell's Kitchen,ARIMA,1757.34
+2025-07-19,Hell's Kitchen,ARIMA,1762.03
+2025-07-20,Hell's Kitchen,ARIMA,1766.73
+2025-07-21,Hell's Kitchen,ARIMA,1771.42
+2025-07-22,Hell's Kitchen,ARIMA,1776.11
+2025-07-23,Hell's Kitchen,ARIMA,1780.8
+2025-07-24,Hell's Kitchen,ARIMA,1785.5
+2025-07-25,Hell's Kitchen,ARIMA,1790.19
+2025-07-26,Hell's Kitchen,ARIMA,1794.88
+2025-07-27,Hell's Kitchen,ARIMA,1799.58
+2025-07-28,Hell's Kitchen,ARIMA,1804.27
+2025-07-29,Hell's Kitchen,ARIMA,1808.96
+2025-07-30,Hell's Kitchen,ARIMA,1813.66
+2025-07-01,Hell's Kitchen,MA7,1647.45
+2025-07-02,Hell's Kitchen,MA7,1647.45
+2025-07-03,Hell's Kitchen,MA7,1647.45
+2025-07-04,Hell's Kitchen,MA7,1647.45
+2025-07-05,Hell's Kitchen,MA7,1647.45
+2025-07-06,Hell's Kitchen,MA7,1647.45
+2025-07-07,Hell's Kitchen,MA7,1647.45
+2025-07-08,Hell's Kitchen,MA7,1647.45
+2025-07-09,Hell's Kitchen,MA7,1647.45
+2025-07-10,Hell's Kitchen,MA7,1647.45
+2025-07-11,Hell's Kitchen,MA7,1647.45
+2025-07-12,Hell's Kitchen,MA7,1647.45
+2025-07-13,Hell's Kitchen,MA7,1647.45
+2025-07-14,Hell's Kitchen,MA7,1647.45
+2025-07-15,Hell's Kitchen,MA7,1647.45
+2025-07-16,Hell's Kitchen,MA7,1647.45
+2025-07-17,Hell's Kitchen,MA7,1647.45
+2025-07-18,Hell's Kitchen,MA7,1647.45
+2025-07-19,Hell's Kitchen,MA7,1647.45
+2025-07-20,Hell's Kitchen,MA7,1647.45
+2025-07-21,Hell's Kitchen,MA7,1647.45
+2025-07-22,Hell's Kitchen,MA7,1647.45
+2025-07-23,Hell's Kitchen,MA7,1647.45
+2025-07-24,Hell's Kitchen,MA7,1647.45
+2025-07-25,Hell's Kitchen,MA7,1647.45
+2025-07-26,Hell's Kitchen,MA7,1647.45
+2025-07-27,Hell's Kitchen,MA7,1647.45
+2025-07-28,Hell's Kitchen,MA7,1647.45
+2025-07-29,Hell's Kitchen,MA7,1647.45
+2025-07-30,Hell's Kitchen,MA7,1647.45
+2025-07-01,Hell's Kitchen,Prophet,1978.71
+2025-07-02,Hell's Kitchen,Prophet,1993.56
+2025-07-03,Hell's Kitchen,Prophet,1983.2
+2025-07-04,Hell's Kitchen,Prophet,2039.74
+2025-07-05,Hell's Kitchen,Prophet,1999.9
+2025-07-06,Hell's Kitchen,Prophet,1988.93
+2025-07-07,Hell's Kitchen,Prophet,2038.47
+2025-07-08,Hell's Kitchen,Prophet,2033.16
+2025-07-09,Hell's Kitchen,Prophet,2048.01
+2025-07-10,Hell's Kitchen,Prophet,2037.64
+2025-07-11,Hell's Kitchen,Prophet,2094.18
+2025-07-12,Hell's Kitchen,Prophet,2054.35
+2025-07-13,Hell's Kitchen,Prophet,2043.37
+2025-07-14,Hell's Kitchen,Prophet,2092.92
+2025-07-15,Hell's Kitchen,Prophet,2087.6
+2025-07-16,Hell's Kitchen,Prophet,2102.45
+2025-07-17,Hell's Kitchen,Prophet,2092.09
+2025-07-18,Hell's Kitchen,Prophet,2148.63
+2025-07-19,Hell's Kitchen,Prophet,2108.79
+2025-07-20,Hell's Kitchen,Prophet,2097.81
+2025-07-21,Hell's Kitchen,Prophet,2147.36
+2025-07-22,Hell's Kitchen,Prophet,2142.04
+2025-07-23,Hell's Kitchen,Prophet,2156.9
+2025-07-24,Hell's Kitchen,Prophet,2146.53
+2025-07-25,Hell's Kitchen,Prophet,2203.07
+2025-07-26,Hell's Kitchen,Prophet,2163.24
+2025-07-27,Hell's Kitchen,Prophet,2152.26
+2025-07-28,Hell's Kitchen,Prophet,2201.81
+2025-07-29,Hell's Kitchen,Prophet,2196.49
+2025-07-30,Hell's Kitchen,Prophet,2211.34
+2025-07-01,Hell's Kitchen,GradBoost,1959.4
+2025-07-02,Hell's Kitchen,GradBoost,1865.31
+2025-07-03,Hell's Kitchen,GradBoost,1945.59
+2025-07-04,Hell's Kitchen,GradBoost,1906.04
+2025-07-05,Hell's Kitchen,GradBoost,1929.29
+2025-07-06,Hell's Kitchen,GradBoost,1903.97
+2025-07-07,Hell's Kitchen,GradBoost,1931.89
+2025-07-08,Hell's Kitchen,GradBoost,1947.07
+2025-07-09,Hell's Kitchen,GradBoost,1931.89
+2025-07-10,Hell's Kitchen,GradBoost,1926.98
+2025-07-11,Hell's Kitchen,GradBoost,1926.98
+2025-07-12,Hell's Kitchen,GradBoost,1921.48
+2025-07-13,Hell's Kitchen,GradBoost,1905.33
+2025-07-14,Hell's Kitchen,GradBoost,1931.89
+2025-07-15,Hell's Kitchen,GradBoost,1931.89
+2025-07-16,Hell's Kitchen,GradBoost,1931.89
+2025-07-17,Hell's Kitchen,GradBoost,1926.98
+2025-07-18,Hell's Kitchen,GradBoost,1926.98
+2025-07-19,Hell's Kitchen,GradBoost,1921.48
+2025-07-20,Hell's Kitchen,GradBoost,1905.33
+2025-07-21,Hell's Kitchen,GradBoost,1931.89
+2025-07-22,Hell's Kitchen,GradBoost,1931.89
+2025-07-23,Hell's Kitchen,GradBoost,1931.89
+2025-07-24,Hell's Kitchen,GradBoost,1926.98
+2025-07-25,Hell's Kitchen,GradBoost,1926.98
+2025-07-26,Hell's Kitchen,GradBoost,1921.48
+2025-07-27,Hell's Kitchen,GradBoost,1905.33
+2025-07-28,Hell's Kitchen,GradBoost,1931.89
+2025-07-29,Hell's Kitchen,GradBoost,1931.89
+2025-07-30,Hell's Kitchen,GradBoost,1931.89
+2025-07-01,Lower Manhattan,Holt,1766.65
+2025-07-02,Lower Manhattan,Holt,1772.36
+2025-07-03,Lower Manhattan,Holt,1778.06
+2025-07-04,Lower Manhattan,Holt,1783.76
+2025-07-05,Lower Manhattan,Holt,1789.46
+2025-07-06,Lower Manhattan,Holt,1795.16
+2025-07-07,Lower Manhattan,Holt,1800.86
+2025-07-08,Lower Manhattan,Holt,1806.57
+2025-07-09,Lower Manhattan,Holt,1812.27
+2025-07-10,Lower Manhattan,Holt,1817.97
+2025-07-11,Lower Manhattan,Holt,1823.67
+2025-07-12,Lower Manhattan,Holt,1829.37
+2025-07-13,Lower Manhattan,Holt,1835.07
+2025-07-14,Lower Manhattan,Holt,1840.78
+2025-07-15,Lower Manhattan,Holt,1846.48
+2025-07-16,Lower Manhattan,Holt,1852.18
+2025-07-17,Lower Manhattan,Holt,1857.88
+2025-07-18,Lower Manhattan,Holt,1863.58
+2025-07-19,Lower Manhattan,Holt,1869.28
+2025-07-20,Lower Manhattan,Holt,1874.99
+2025-07-21,Lower Manhattan,Holt,1880.69
+2025-07-22,Lower Manhattan,Holt,1886.39
+2025-07-23,Lower Manhattan,Holt,1892.09
+2025-07-24,Lower Manhattan,Holt,1897.79
+2025-07-25,Lower Manhattan,Holt,1903.49
+2025-07-26,Lower Manhattan,Holt,1909.2
+2025-07-27,Lower Manhattan,Holt,1914.9
+2025-07-28,Lower Manhattan,Holt,1920.6
+2025-07-29,Lower Manhattan,Holt,1926.3
+2025-07-30,Lower Manhattan,Holt,1932.0
+2025-07-01,Lower Manhattan,ARIMA,1873.33
+2025-07-02,Lower Manhattan,ARIMA,1916.18
+2025-07-03,Lower Manhattan,ARIMA,1936.23
+2025-07-04,Lower Manhattan,ARIMA,1947.87
+2025-07-05,Lower Manhattan,ARIMA,1956.4
+2025-07-06,Lower Manhattan,ARIMA,1963.77
+2025-07-07,Lower Manhattan,ARIMA,1970.73
+2025-07-08,Lower Manhattan,ARIMA,1977.53
+2025-07-09,Lower Manhattan,ARIMA,1984.27
+2025-07-10,Lower Manhattan,ARIMA,1990.99
+2025-07-11,Lower Manhattan,ARIMA,1997.7
+2025-07-12,Lower Manhattan,ARIMA,2004.41
+2025-07-13,Lower Manhattan,ARIMA,2011.12
+2025-07-14,Lower Manhattan,ARIMA,2017.83
+2025-07-15,Lower Manhattan,ARIMA,2024.54
+2025-07-16,Lower Manhattan,ARIMA,2031.24
+2025-07-17,Lower Manhattan,ARIMA,2037.95
+2025-07-18,Lower Manhattan,ARIMA,2044.66
+2025-07-19,Lower Manhattan,ARIMA,2051.37
+2025-07-20,Lower Manhattan,ARIMA,2058.07
+2025-07-21,Lower Manhattan,ARIMA,2064.78
+2025-07-22,Lower Manhattan,ARIMA,2071.49
+2025-07-23,Lower Manhattan,ARIMA,2078.19
+2025-07-24,Lower Manhattan,ARIMA,2084.9
+2025-07-25,Lower Manhattan,ARIMA,2091.61
+2025-07-26,Lower Manhattan,ARIMA,2098.32
+2025-07-27,Lower Manhattan,ARIMA,2105.02
+2025-07-28,Lower Manhattan,ARIMA,2111.73
+2025-07-29,Lower Manhattan,ARIMA,2118.44
+2025-07-30,Lower Manhattan,ARIMA,2125.15
+2025-07-01,Lower Manhattan,MA7,1932.56
+2025-07-02,Lower Manhattan,MA7,1932.56
+2025-07-03,Lower Manhattan,MA7,1932.56
+2025-07-04,Lower Manhattan,MA7,1932.56
+2025-07-05,Lower Manhattan,MA7,1932.56
+2025-07-06,Lower Manhattan,MA7,1932.56
+2025-07-07,Lower Manhattan,MA7,1932.56
+2025-07-08,Lower Manhattan,MA7,1932.56
+2025-07-09,Lower Manhattan,MA7,1932.56
+2025-07-10,Lower Manhattan,MA7,1932.56
+2025-07-11,Lower Manhattan,MA7,1932.56
+2025-07-12,Lower Manhattan,MA7,1932.56
+2025-07-13,Lower Manhattan,MA7,1932.56
+2025-07-14,Lower Manhattan,MA7,1932.56
+2025-07-15,Lower Manhattan,MA7,1932.56
+2025-07-16,Lower Manhattan,MA7,1932.56
+2025-07-17,Lower Manhattan,MA7,1932.56
+2025-07-18,Lower Manhattan,MA7,1932.56
+2025-07-19,Lower Manhattan,MA7,1932.56
+2025-07-20,Lower Manhattan,MA7,1932.56
+2025-07-21,Lower Manhattan,MA7,1932.56
+2025-07-22,Lower Manhattan,MA7,1932.56
+2025-07-23,Lower Manhattan,MA7,1932.56
+2025-07-24,Lower Manhattan,MA7,1932.56
+2025-07-25,Lower Manhattan,MA7,1932.56
+2025-07-26,Lower Manhattan,MA7,1932.56
+2025-07-27,Lower Manhattan,MA7,1932.56
+2025-07-28,Lower Manhattan,MA7,1932.56
+2025-07-29,Lower Manhattan,MA7,1932.56
+2025-07-30,Lower Manhattan,MA7,1932.56
+2025-07-01,Lower Manhattan,Prophet,1991.35
+2025-07-02,Lower Manhattan,Prophet,1942.07
+2025-07-03,Lower Manhattan,Prophet,2039.18
+2025-07-04,Lower Manhattan,Prophet,1980.48
+2025-07-05,Lower Manhattan,Prophet,1962.42
+2025-07-06,Lower Manhattan,Prophet,1996.79
+2025-07-07,Lower Manhattan,Prophet,1997.83
+2025-07-08,Lower Manhattan,Prophet,2048.16
+2025-07-09,Lower Manhattan,Prophet,1998.88
+2025-07-10,Lower Manhattan,Prophet,2095.99
+2025-07-11,Lower Manhattan,Prophet,2037.29
+2025-07-12,Lower Manhattan,Prophet,2019.23
+2025-07-13,Lower Manhattan,Prophet,2053.6
+2025-07-14,Lower Manhattan,Prophet,2054.64
+2025-07-15,Lower Manhattan,Prophet,2104.97
+2025-07-16,Lower Manhattan,Prophet,2055.69
+2025-07-17,Lower Manhattan,Prophet,2152.8
+2025-07-18,Lower Manhattan,Prophet,2094.1
+2025-07-19,Lower Manhattan,Prophet,2076.04
+2025-07-20,Lower Manhattan,Prophet,2110.41
+2025-07-21,Lower Manhattan,Prophet,2111.45
+2025-07-22,Lower Manhattan,Prophet,2161.78
+2025-07-23,Lower Manhattan,Prophet,2112.5
+2025-07-24,Lower Manhattan,Prophet,2209.61
+2025-07-25,Lower Manhattan,Prophet,2150.91
+2025-07-26,Lower Manhattan,Prophet,2132.85
+2025-07-27,Lower Manhattan,Prophet,2167.22
+2025-07-28,Lower Manhattan,Prophet,2168.26
+2025-07-29,Lower Manhattan,Prophet,2218.59
+2025-07-30,Lower Manhattan,Prophet,2169.3
+2025-07-01,Lower Manhattan,GradBoost,1684.32
+2025-07-02,Lower Manhattan,GradBoost,1686.09
+2025-07-03,Lower Manhattan,GradBoost,1657.31
+2025-07-04,Lower Manhattan,GradBoost,1442.97
+2025-07-05,Lower Manhattan,GradBoost,1639.76
+2025-07-06,Lower Manhattan,GradBoost,1589.22
+2025-07-07,Lower Manhattan,GradBoost,1577.68
+2025-07-08,Lower Manhattan,GradBoost,1589.22
+2025-07-09,Lower Manhattan,GradBoost,1589.22
+2025-07-10,Lower Manhattan,GradBoost,1596.47
+2025-07-11,Lower Manhattan,GradBoost,1578.01
+2025-07-12,Lower Manhattan,GradBoost,1524.33
+2025-07-13,Lower Manhattan,GradBoost,1585.07
+2025-07-14,Lower Manhattan,GradBoost,1586.51
+2025-07-15,Lower Manhattan,GradBoost,1598.05
+2025-07-16,Lower Manhattan,GradBoost,1598.05
+2025-07-17,Lower Manhattan,GradBoost,1609.05
+2025-07-18,Lower Manhattan,GradBoost,1682.71
+2025-07-19,Lower Manhattan,GradBoost,1673.05
+2025-07-20,Lower Manhattan,GradBoost,1673.05
+2025-07-21,Lower Manhattan,GradBoost,1598.54
+2025-07-22,Lower Manhattan,GradBoost,1598.05
+2025-07-23,Lower Manhattan,GradBoost,1598.05
+2025-07-24,Lower Manhattan,GradBoost,1665.1
+2025-07-25,Lower Manhattan,GradBoost,1660.47
+2025-07-26,Lower Manhattan,GradBoost,1660.47
+2025-07-27,Lower Manhattan,GradBoost,1660.47
+2025-07-28,Lower Manhattan,GradBoost,1598.54
+2025-07-29,Lower Manhattan,GradBoost,1598.05
+2025-07-30,Lower Manhattan,GradBoost,1598.05

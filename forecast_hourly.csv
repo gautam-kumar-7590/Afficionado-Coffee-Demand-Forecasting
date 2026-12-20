@@ -1,0 +1,1291 @@
+date,store_location,hour,hourly_forecast
+2025-07-01,Astoria,7,153.98
+2025-07-01,Astoria,8,180.16
+2025-07-01,Astoria,9,186.39
+2025-07-01,Astoria,10,202.48
+2025-07-01,Astoria,11,131.8
+2025-07-01,Astoria,12,131.05
+2025-07-01,Astoria,13,133.86
+2025-07-01,Astoria,14,125.94
+2025-07-01,Astoria,15,129.88
+2025-07-01,Astoria,16,129.97
+2025-07-01,Astoria,17,128.0
+2025-07-01,Astoria,18,136.31
+2025-07-01,Astoria,19,144.46
+2025-07-02,Astoria,7,154.45
+2025-07-02,Astoria,8,180.71
+2025-07-02,Astoria,9,186.96
+2025-07-02,Astoria,10,203.1
+2025-07-02,Astoria,11,132.2
+2025-07-02,Astoria,12,131.45
+2025-07-02,Astoria,13,134.27
+2025-07-02,Astoria,14,126.32
+2025-07-02,Astoria,15,130.28
+2025-07-02,Astoria,16,130.37
+2025-07-02,Astoria,17,128.4
+2025-07-02,Astoria,18,136.73
+2025-07-02,Astoria,19,144.9
+2025-07-03,Astoria,7,154.92
+2025-07-03,Astoria,8,181.26
+2025-07-03,Astoria,9,187.53
+2025-07-03,Astoria,10,203.72
+2025-07-03,Astoria,11,132.6
+2025-07-03,Astoria,12,131.85
+2025-07-03,Astoria,13,134.68
+2025-07-03,Astoria,14,126.71
+2025-07-03,Astoria,15,130.68
+2025-07-03,Astoria,16,130.77
+2025-07-03,Astoria,17,128.79
+2025-07-03,Astoria,18,137.15
+2025-07-03,Astoria,19,145.34
+2025-07-04,Astoria,7,155.39
+2025-07-04,Astoria,8,181.81
+2025-07-04,Astoria,9,188.1
+2025-07-04,Astoria,10,204.34
+2025-07-04,Astoria,11,133.01
+2025-07-04,Astoria,12,132.25
+2025-07-04,Astoria,13,135.09
+2025-07-04,Astoria,14,127.09
+2025-07-04,Astoria,15,131.07
+2025-07-04,Astoria,16,131.16
+2025-07-04,Astoria,17,129.18
+2025-07-04,Astoria,18,137.56
+2025-07-04,Astoria,19,145.78
+2025-07-05,Astoria,7,155.86
+2025-07-05,Astoria,8,182.37
+2025-07-05,Astoria,9,188.67
+2025-07-05,Astoria,10,204.96
+2025-07-05,Astoria,11,133.41
+2025-07-05,Astoria,12,132.66
+2025-07-05,Astoria,13,135.5
+2025-07-05,Astoria,14,127.48
+2025-07-05,Astoria,15,131.47
+2025-07-05,Astoria,16,131.56
+2025-07-05,Astoria,17,129.57
+2025-07-05,Astoria,18,137.98
+2025-07-05,Astoria,19,146.23
+2025-07-06,Astoria,7,156.33
+2025-07-06,Astoria,8,182.92
+2025-07-06,Astoria,9,189.24
+2025-07-06,Astoria,10,205.58
+2025-07-06,Astoria,11,133.81
+2025-07-06,Astoria,12,133.06
+2025-07-06,Astoria,13,135.91
+2025-07-06,Astoria,14,127.86
+2025-07-06,Astoria,15,131.87
+2025-07-06,Astoria,16,131.96
+2025-07-06,Astoria,17,129.96
+2025-07-06,Astoria,18,138.4
+2025-07-06,Astoria,19,146.67
+2025-07-07,Astoria,7,156.8
+2025-07-07,Astoria,8,183.47
+2025-07-07,Astoria,9,189.81
+2025-07-07,Astoria,10,206.2
+2025-07-07,Astoria,11,134.22
+2025-07-07,Astoria,12,133.46
+2025-07-07,Astoria,13,136.32
+2025-07-07,Astoria,14,128.25
+2025-07-07,Astoria,15,132.27
+2025-07-07,Astoria,16,132.36
+2025-07-07,Astoria,17,130.35
+2025-07-07,Astoria,18,138.82
+2025-07-07,Astoria,19,147.11
+2025-07-08,Astoria,7,157.27
+2025-07-08,Astoria,8,184.02
+2025-07-08,Astoria,9,190.39
+2025-07-08,Astoria,10,206.82
+2025-07-08,Astoria,11,134.62
+2025-07-08,Astoria,12,133.86
+2025-07-08,Astoria,13,136.73
+2025-07-08,Astoria,14,128.63
+2025-07-08,Astoria,15,132.66
+2025-07-08,Astoria,16,132.76
+2025-07-08,Astoria,17,130.75
+2025-07-08,Astoria,18,139.23
+2025-07-08,Astoria,19,147.55
+2025-07-09,Astoria,7,157.75
+2025-07-09,Astoria,8,184.57
+2025-07-09,Astoria,9,190.96
+2025-07-09,Astoria,10,207.44
+2025-07-09,Astoria,11,135.02
+2025-07-09,Astoria,12,134.26
+2025-07-09,Astoria,13,137.13
+2025-07-09,Astoria,14,129.02
+2025-07-09,Astoria,15,133.06
+2025-07-09,Astoria,16,133.15
+2025-07-09,Astoria,17,131.14
+2025-07-09,Astoria,18,139.65
+2025-07-09,Astoria,19,148.0
+2025-07-10,Astoria,7,158.22
+2025-07-10,Astoria,8,185.12
+2025-07-10,Astoria,9,191.53
+2025-07-10,Astoria,10,208.06
+2025-07-10,Astoria,11,135.43
+2025-07-10,Astoria,12,134.66
+2025-07-10,Astoria,13,137.54
+2025-07-10,Astoria,14,129.4
+2025-07-10,Astoria,15,133.46
+2025-07-10,Astoria,16,133.55
+2025-07-10,Astoria,17,131.53
+2025-07-10,Astoria,18,140.07
+2025-07-10,Astoria,19,148.44
+2025-07-11,Astoria,7,158.69
+2025-07-11,Astoria,8,185.67
+2025-07-11,Astoria,9,192.1
+2025-07-11,Astoria,10,208.68
+2025-07-11,Astoria,11,135.83
+2025-07-11,Astoria,12,135.06
+2025-07-11,Astoria,13,137.95
+2025-07-11,Astoria,14,129.79
+2025-07-11,Astoria,15,133.86
+2025-07-11,Astoria,16,133.95
+2025-07-11,Astoria,17,131.92
+2025-07-11,Astoria,18,140.49
+2025-07-11,Astoria,19,148.88
+2025-07-12,Astoria,7,159.16
+2025-07-12,Astoria,8,186.23
+2025-07-12,Astoria,9,192.67
+2025-07-12,Astoria,10,209.3
+2025-07-12,Astoria,11,136.23
+2025-07-12,Astoria,12,135.46
+2025-07-12,Astoria,13,138.36
+2025-07-12,Astoria,14,130.18
+2025-07-12,Astoria,15,134.25
+2025-07-12,Astoria,16,134.35
+2025-07-12,Astoria,17,132.31
+2025-07-12,Astoria,18,140.9
+2025-07-12,Astoria,19,149.32
+2025-07-13,Astoria,7,159.63
+2025-07-13,Astoria,8,186.78
+2025-07-13,Astoria,9,193.24
+2025-07-13,Astoria,10,209.92
+2025-07-13,Astoria,11,136.64
+2025-07-13,Astoria,12,135.87
+2025-07-13,Astoria,13,138.77
+2025-07-13,Astoria,14,130.56
+2025-07-13,Astoria,15,134.65
+2025-07-13,Astoria,16,134.74
+2025-07-13,Astoria,17,132.71
+2025-07-13,Astoria,18,141.32
+2025-07-13,Astoria,19,149.76
+2025-07-14,Astoria,7,160.1
+2025-07-14,Astoria,8,187.33
+2025-07-14,Astoria,9,193.81
+2025-07-14,Astoria,10,210.54
+2025-07-14,Astoria,11,137.04
+2025-07-14,Astoria,12,136.27
+2025-07-14,Astoria,13,139.18
+2025-07-14,Astoria,14,130.95
+2025-07-14,Astoria,15,135.05
+2025-07-14,Astoria,16,135.14
+2025-07-14,Astoria,17,133.1
+2025-07-14,Astoria,18,141.74
+2025-07-14,Astoria,19,150.21
+2025-07-15,Astoria,7,160.57
+2025-07-15,Astoria,8,187.88
+2025-07-15,Astoria,9,194.38
+2025-07-15,Astoria,10,211.16
+2025-07-15,Astoria,11,137.45
+2025-07-15,Astoria,12,136.67
+2025-07-15,Astoria,13,139.59
+2025-07-15,Astoria,14,131.33
+2025-07-15,Astoria,15,135.45
+2025-07-15,Astoria,16,135.54
+2025-07-15,Astoria,17,133.49
+2025-07-15,Astoria,18,142.15
+2025-07-15,Astoria,19,150.65
+2025-07-16,Astoria,7,161.05
+2025-07-16,Astoria,8,188.43
+2025-07-16,Astoria,9,194.95
+2025-07-16,Astoria,10,211.78
+2025-07-16,Astoria,11,137.85
+2025-07-16,Astoria,12,137.07
+2025-07-16,Astoria,13,140.0
+2025-07-16,Astoria,14,131.72
+2025-07-16,Astoria,15,135.84
+2025-07-16,Astoria,16,135.94
+2025-07-16,Astoria,17,133.88
+2025-07-16,Astoria,18,142.57
+2025-07-16,Astoria,19,151.09
+2025-07-17,Astoria,7,161.52
+2025-07-17,Astoria,8,188.98
+2025-07-17,Astoria,9,195.52
+2025-07-17,Astoria,10,212.4
+2025-07-17,Astoria,11,138.25
+2025-07-17,Astoria,12,137.47
+2025-07-17,Astoria,13,140.41
+2025-07-17,Astoria,14,132.1
+2025-07-17,Astoria,15,136.24
+2025-07-17,Astoria,16,136.34
+2025-07-17,Astoria,17,134.27
+2025-07-17,Astoria,18,142.99
+2025-07-17,Astoria,19,151.53
+2025-07-18,Astoria,7,161.99
+2025-07-18,Astoria,8,189.53
+2025-07-18,Astoria,9,196.09
+2025-07-18,Astoria,10,213.02
+2025-07-18,Astoria,11,138.66
+2025-07-18,Astoria,12,137.87
+2025-07-18,Astoria,13,140.82
+2025-07-18,Astoria,14,132.49
+2025-07-18,Astoria,15,136.64
+2025-07-18,Astoria,16,136.73
+2025-07-18,Astoria,17,134.66
+2025-07-18,Astoria,18,143.41
+2025-07-18,Astoria,19,151.98
+2025-07-19,Astoria,7,162.46
+2025-07-19,Astoria,8,190.09
+2025-07-19,Astoria,9,196.66
+2025-07-19,Astoria,10,213.64
+2025-07-19,Astoria,11,139.06
+2025-07-19,Astoria,12,138.27
+2025-07-19,Astoria,13,141.23
+2025-07-19,Astoria,14,132.87
+2025-07-19,Astoria,15,137.04
+2025-07-19,Astoria,16,137.13
+2025-07-19,Astoria,17,135.06
+2025-07-19,Astoria,18,143.82
+2025-07-19,Astoria,19,152.42
+2025-07-20,Astoria,7,162.93
+2025-07-20,Astoria,8,190.64
+2025-07-20,Astoria,9,197.23
+2025-07-20,Astoria,10,214.26
+2025-07-20,Astoria,11,139.46
+2025-07-20,Astoria,12,138.67
+2025-07-20,Astoria,13,141.64
+2025-07-20,Astoria,14,133.26
+2025-07-20,Astoria,15,137.43
+2025-07-20,Astoria,16,137.53
+2025-07-20,Astoria,17,135.45
+2025-07-20,Astoria,18,144.24
+2025-07-20,Astoria,19,152.86
+2025-07-21,Astoria,7,163.4
+2025-07-21,Astoria,8,191.19
+2025-07-21,Astoria,9,197.8
+2025-07-21,Astoria,10,214.88
+2025-07-21,Astoria,11,139.87
+2025-07-21,Astoria,12,139.07
+2025-07-21,Astoria,13,142.05
+2025-07-21,Astoria,14,133.65
+2025-07-21,Astoria,15,137.83
+2025-07-21,Astoria,16,137.93
+2025-07-21,Astoria,17,135.84
+2025-07-21,Astoria,18,144.66
+2025-07-21,Astoria,19,153.3
+2025-07-22,Astoria,7,163.87
+2025-07-22,Astoria,8,191.74
+2025-07-22,Astoria,9,198.37
+2025-07-22,Astoria,10,215.5
+2025-07-22,Astoria,11,140.27
+2025-07-22,Astoria,12,139.48
+2025-07-22,Astoria,13,142.46
+2025-07-22,Astoria,14,134.03
+2025-07-22,Astoria,15,138.23
+2025-07-22,Astoria,16,138.33
+2025-07-22,Astoria,17,136.23
+2025-07-22,Astoria,18,145.08
+2025-07-22,Astoria,19,153.74
+2025-07-23,Astoria,7,164.35
+2025-07-23,Astoria,8,192.29
+2025-07-23,Astoria,9,198.94
+2025-07-23,Astoria,10,216.12
+2025-07-23,Astoria,11,140.67
+2025-07-23,Astoria,12,139.88
+2025-07-23,Astoria,13,142.87
+2025-07-23,Astoria,14,134.42
+2025-07-23,Astoria,15,138.63
+2025-07-23,Astoria,16,138.72
+2025-07-23,Astoria,17,136.62
+2025-07-23,Astoria,18,145.49
+2025-07-23,Astoria,19,154.19
+2025-07-24,Astoria,7,164.82
+2025-07-24,Astoria,8,192.84
+2025-07-24,Astoria,9,199.51
+2025-07-24,Astoria,10,216.74
+2025-07-24,Astoria,11,141.08
+2025-07-24,Astoria,12,140.28
+2025-07-24,Astoria,13,143.28
+2025-07-24,Astoria,14,134.8
+2025-07-24,Astoria,15,139.02
+2025-07-24,Astoria,16,139.12
+2025-07-24,Astoria,17,137.02
+2025-07-24,Astoria,18,145.91
+2025-07-24,Astoria,19,154.63
+2025-07-25,Astoria,7,165.29
+2025-07-25,Astoria,8,193.4
+2025-07-25,Astoria,9,200.09
+2025-07-25,Astoria,10,217.36
+2025-07-25,Astoria,11,141.48
+2025-07-25,Astoria,12,140.68
+2025-07-25,Astoria,13,143.69
+2025-07-25,Astoria,14,135.19
+2025-07-25,Astoria,15,139.42
+2025-07-25,Astoria,16,139.52
+2025-07-25,Astoria,17,137.41
+2025-07-25,Astoria,18,146.33
+2025-07-25,Astoria,19,155.07
+2025-07-26,Astoria,7,165.76
+2025-07-26,Astoria,8,193.95
+2025-07-26,Astoria,9,200.66
+2025-07-26,Astoria,10,217.98
+2025-07-26,Astoria,11,141.88
+2025-07-26,Astoria,12,141.08
+2025-07-26,Astoria,13,144.1
+2025-07-26,Astoria,14,135.57
+2025-07-26,Astoria,15,139.82
+2025-07-26,Astoria,16,139.92
+2025-07-26,Astoria,17,137.8
+2025-07-26,Astoria,18,146.74
+2025-07-26,Astoria,19,155.51
+2025-07-27,Astoria,7,166.23
+2025-07-27,Astoria,8,194.5
+2025-07-27,Astoria,9,201.23
+2025-07-27,Astoria,10,218.6
+2025-07-27,Astoria,11,142.29
+2025-07-27,Astoria,12,141.48
+2025-07-27,Astoria,13,144.51
+2025-07-27,Astoria,14,135.96
+2025-07-27,Astoria,15,140.22
+2025-07-27,Astoria,16,140.32
+2025-07-27,Astoria,17,138.19
+2025-07-27,Astoria,18,147.16
+2025-07-27,Astoria,19,155.96
+2025-07-28,Astoria,7,166.7
+2025-07-28,Astoria,8,195.05
+2025-07-28,Astoria,9,201.8
+2025-07-28,Astoria,10,219.22
+2025-07-28,Astoria,11,142.69
+2025-07-28,Astoria,12,141.88
+2025-07-28,Astoria,13,144.92
+2025-07-28,Astoria,14,136.34
+2025-07-28,Astoria,15,140.62
+2025-07-28,Astoria,16,140.71
+2025-07-28,Astoria,17,138.58
+2025-07-28,Astoria,18,147.58
+2025-07-28,Astoria,19,156.4
+2025-07-29,Astoria,7,167.17
+2025-07-29,Astoria,8,195.6
+2025-07-29,Astoria,9,202.37
+2025-07-29,Astoria,10,219.83
+2025-07-29,Astoria,11,143.09
+2025-07-29,Astoria,12,142.28
+2025-07-29,Astoria,13,145.33
+2025-07-29,Astoria,14,136.73
+2025-07-29,Astoria,15,141.01
+2025-07-29,Astoria,16,141.11
+2025-07-29,Astoria,17,138.98
+2025-07-29,Astoria,18,148.0
+2025-07-29,Astoria,19,156.84
+2025-07-30,Astoria,7,167.64
+2025-07-30,Astoria,8,196.15
+2025-07-30,Astoria,9,202.94
+2025-07-30,Astoria,10,220.45
+2025-07-30,Astoria,11,143.5
+2025-07-30,Astoria,12,142.69
+2025-07-30,Astoria,13,145.74
+2025-07-30,Astoria,14,137.11
+2025-07-30,Astoria,15,141.41
+2025-07-30,Astoria,16,141.51
+2025-07-30,Astoria,17,139.37
+2025-07-30,Astoria,18,148.41
+2025-07-30,Astoria,19,157.28
+2025-07-01,Lower Manhattan,6,106.49
+2025-07-01,Lower Manhattan,7,217.0
+2025-07-01,Lower Manhattan,8,220.09
+2025-07-01,Lower Manhattan,9,218.88
+2025-07-01,Lower Manhattan,10,241.42
+2025-07-01,Lower Manhattan,11,99.98
+2025-07-01,Lower Manhattan,12,96.51
+2025-07-01,Lower Manhattan,13,98.4
+2025-07-01,Lower Manhattan,14,108.7
+2025-07-01,Lower Manhattan,15,115.56
+2025-07-01,Lower Manhattan,16,97.77
+2025-07-01,Lower Manhattan,17,85.14
+2025-07-01,Lower Manhattan,18,52.36
+2025-07-01,Lower Manhattan,19,6.0
+2025-07-01,Lower Manhattan,20,2.38
+2025-07-02,Lower Manhattan,6,106.83
+2025-07-02,Lower Manhattan,7,217.7
+2025-07-02,Lower Manhattan,8,220.81
+2025-07-02,Lower Manhattan,9,219.58
+2025-07-02,Lower Manhattan,10,242.2
+2025-07-02,Lower Manhattan,11,100.3
+2025-07-02,Lower Manhattan,12,96.82
+2025-07-02,Lower Manhattan,13,98.71
+2025-07-02,Lower Manhattan,14,109.06
+2025-07-02,Lower Manhattan,15,115.93
+2025-07-02,Lower Manhattan,16,98.08
+2025-07-02,Lower Manhattan,17,85.41
+2025-07-02,Lower Manhattan,18,52.53
+2025-07-02,Lower Manhattan,19,6.02
+2025-07-02,Lower Manhattan,20,2.38
+2025-07-03,Lower Manhattan,6,107.17
+2025-07-03,Lower Manhattan,7,218.4
+2025-07-03,Lower Manhattan,8,221.52
+2025-07-03,Lower Manhattan,9,220.29
+2025-07-03,Lower Manhattan,10,242.98
+2025-07-03,Lower Manhattan,11,100.62
+2025-07-03,Lower Manhattan,12,97.13
+2025-07-03,Lower Manhattan,13,99.03
+2025-07-03,Lower Manhattan,14,109.41
+2025-07-03,Lower Manhattan,15,116.31
+2025-07-03,Lower Manhattan,16,98.4
+2025-07-03,Lower Manhattan,17,85.69
+2025-07-03,Lower Manhattan,18,52.7
+2025-07-03,Lower Manhattan,19,6.04
+2025-07-03,Lower Manhattan,20,2.39
+2025-07-04,Lower Manhattan,6,107.52
+2025-07-04,Lower Manhattan,7,219.1
+2025-07-04,Lower Manhattan,8,222.23
+2025-07-04,Lower Manhattan,9,221.0
+2025-07-04,Lower Manhattan,10,243.76
+2025-07-04,Lower Manhattan,11,100.94
+2025-07-04,Lower Manhattan,12,97.44
+2025-07-04,Lower Manhattan,13,99.35
+2025-07-04,Lower Manhattan,14,109.76
+2025-07-04,Lower Manhattan,15,116.68
+2025-07-04,Lower Manhattan,16,98.71
+2025-07-04,Lower Manhattan,17,85.96
+2025-07-04,Lower Manhattan,18,52.87
+2025-07-04,Lower Manhattan,19,6.06
+2025-07-04,Lower Manhattan,20,2.4
+2025-07-05,Lower Manhattan,6,107.86
+2025-07-05,Lower Manhattan,7,219.8
+2025-07-05,Lower Manhattan,8,222.94
+2025-07-05,Lower Manhattan,9,221.7
+2025-07-05,Lower Manhattan,10,244.53
+2025-07-05,Lower Manhattan,11,101.27
+2025-07-05,Lower Manhattan,12,97.75
+2025-07-05,Lower Manhattan,13,99.67
+2025-07-05,Lower Manhattan,14,110.11
+2025-07-05,Lower Manhattan,15,117.05
+2025-07-05,Lower Manhattan,16,99.03
+2025-07-05,Lower Manhattan,17,86.24
+2025-07-05,Lower Manhattan,18,53.04
+2025-07-05,Lower Manhattan,19,6.08
+2025-07-05,Lower Manhattan,20,2.41
+2025-07-06,Lower Manhattan,6,108.2
+2025-07-06,Lower Manhattan,7,220.5
+2025-07-06,Lower Manhattan,8,223.65
+2025-07-06,Lower Manhattan,9,222.41
+2025-07-06,Lower Manhattan,10,245.31
+2025-07-06,Lower Manhattan,11,101.59
+2025-07-06,Lower Manhattan,12,98.06
+2025-07-06,Lower Manhattan,13,99.98
+2025-07-06,Lower Manhattan,14,110.46
+2025-07-06,Lower Manhattan,15,117.42
+2025-07-06,Lower Manhattan,16,99.34
+2025-07-06,Lower Manhattan,17,86.51
+2025-07-06,Lower Manhattan,18,53.2
+2025-07-06,Lower Manhattan,19,6.1
+2025-07-06,Lower Manhattan,20,2.42
+2025-07-07,Lower Manhattan,6,108.55
+2025-07-07,Lower Manhattan,7,221.2
+2025-07-07,Lower Manhattan,8,224.36
+2025-07-07,Lower Manhattan,9,223.11
+2025-07-07,Lower Manhattan,10,246.09
+2025-07-07,Lower Manhattan,11,101.91
+2025-07-07,Lower Manhattan,12,98.38
+2025-07-07,Lower Manhattan,13,100.3
+2025-07-07,Lower Manhattan,14,110.81
+2025-07-07,Lower Manhattan,15,117.8
+2025-07-07,Lower Manhattan,16,99.66
+2025-07-07,Lower Manhattan,17,86.79
+2025-07-07,Lower Manhattan,18,53.37
+2025-07-07,Lower Manhattan,19,6.11
+2025-07-07,Lower Manhattan,20,2.42
+2025-07-08,Lower Manhattan,6,108.89
+2025-07-08,Lower Manhattan,7,221.9
+2025-07-08,Lower Manhattan,8,225.07
+2025-07-08,Lower Manhattan,9,223.82
+2025-07-08,Lower Manhattan,10,246.87
+2025-07-08,Lower Manhattan,11,102.24
+2025-07-08,Lower Manhattan,12,98.69
+2025-07-08,Lower Manhattan,13,100.62
+2025-07-08,Lower Manhattan,14,111.16
+2025-07-08,Lower Manhattan,15,118.17
+2025-07-08,Lower Manhattan,16,99.98
+2025-07-08,Lower Manhattan,17,87.06
+2025-07-08,Lower Manhattan,18,53.54
+2025-07-08,Lower Manhattan,19,6.13
+2025-07-08,Lower Manhattan,20,2.43
+2025-07-09,Lower Manhattan,6,109.24
+2025-07-09,Lower Manhattan,7,222.6
+2025-07-09,Lower Manhattan,8,225.78
+2025-07-09,Lower Manhattan,9,224.53
+2025-07-09,Lower Manhattan,10,247.65
+2025-07-09,Lower Manhattan,11,102.56
+2025-07-09,Lower Manhattan,12,99.0
+2025-07-09,Lower Manhattan,13,100.94
+2025-07-09,Lower Manhattan,14,111.51
+2025-07-09,Lower Manhattan,15,118.54
+2025-07-09,Lower Manhattan,16,100.29
+2025-07-09,Lower Manhattan,17,87.34
+2025-07-09,Lower Manhattan,18,53.71
+2025-07-09,Lower Manhattan,19,6.15
+2025-07-09,Lower Manhattan,20,2.44
+2025-07-10,Lower Manhattan,6,109.58
+2025-07-10,Lower Manhattan,7,223.3
+2025-07-10,Lower Manhattan,8,226.49
+2025-07-10,Lower Manhattan,9,225.23
+2025-07-10,Lower Manhattan,10,248.43
+2025-07-10,Lower Manhattan,11,102.88
+2025-07-10,Lower Manhattan,12,99.31
+2025-07-10,Lower Manhattan,13,101.25
+2025-07-10,Lower Manhattan,14,111.86
+2025-07-10,Lower Manhattan,15,118.92
+2025-07-10,Lower Manhattan,16,100.61
+2025-07-10,Lower Manhattan,17,87.61
+2025-07-10,Lower Manhattan,18,53.88
+2025-07-10,Lower Manhattan,19,6.17
+2025-07-10,Lower Manhattan,20,2.45
+2025-07-11,Lower Manhattan,6,109.92
+2025-07-11,Lower Manhattan,7,224.0
+2025-07-11,Lower Manhattan,8,227.2
+2025-07-11,Lower Manhattan,9,225.94
+2025-07-11,Lower Manhattan,10,249.21
+2025-07-11,Lower Manhattan,11,103.2
+2025-07-11,Lower Manhattan,12,99.62
+2025-07-11,Lower Manhattan,13,101.57
+2025-07-11,Lower Manhattan,14,112.21
+2025-07-11,Lower Manhattan,15,119.29
+2025-07-11,Lower Manhattan,16,100.92
+2025-07-11,Lower Manhattan,17,87.88
+2025-07-11,Lower Manhattan,18,54.05
+2025-07-11,Lower Manhattan,19,6.19
+2025-07-11,Lower Manhattan,20,2.45
+2025-07-12,Lower Manhattan,6,110.27
+2025-07-12,Lower Manhattan,7,224.7
+2025-07-12,Lower Manhattan,8,227.91
+2025-07-12,Lower Manhattan,9,226.65
+2025-07-12,Lower Manhattan,10,249.99
+2025-07-12,Lower Manhattan,11,103.53
+2025-07-12,Lower Manhattan,12,99.93
+2025-07-12,Lower Manhattan,13,101.89
+2025-07-12,Lower Manhattan,14,112.56
+2025-07-12,Lower Manhattan,15,119.66
+2025-07-12,Lower Manhattan,16,101.24
+2025-07-12,Lower Manhattan,17,88.16
+2025-07-12,Lower Manhattan,18,54.22
+2025-07-12,Lower Manhattan,19,6.21
+2025-07-12,Lower Manhattan,20,2.46
+2025-07-13,Lower Manhattan,6,110.61
+2025-07-13,Lower Manhattan,7,225.4
+2025-07-13,Lower Manhattan,8,228.62
+2025-07-13,Lower Manhattan,9,227.35
+2025-07-13,Lower Manhattan,10,250.77
+2025-07-13,Lower Manhattan,11,103.85
+2025-07-13,Lower Manhattan,12,100.24
+2025-07-13,Lower Manhattan,13,102.21
+2025-07-13,Lower Manhattan,14,112.91
+2025-07-13,Lower Manhattan,15,120.03
+2025-07-13,Lower Manhattan,16,101.55
+2025-07-13,Lower Manhattan,17,88.43
+2025-07-13,Lower Manhattan,18,54.39
+2025-07-13,Lower Manhattan,19,6.23
+2025-07-13,Lower Manhattan,20,2.47
+2025-07-14,Lower Manhattan,6,110.95
+2025-07-14,Lower Manhattan,7,226.1
+2025-07-14,Lower Manhattan,8,229.33
+2025-07-14,Lower Manhattan,9,228.06
+2025-07-14,Lower Manhattan,10,251.55
+2025-07-14,Lower Manhattan,11,104.17
+2025-07-14,Lower Manhattan,12,100.56
+2025-07-14,Lower Manhattan,13,102.52
+2025-07-14,Lower Manhattan,14,113.27
+2025-07-14,Lower Manhattan,15,120.41
+2025-07-14,Lower Manhattan,16,101.87
+2025-07-14,Lower Manhattan,17,88.71
+2025-07-14,Lower Manhattan,18,54.56
+2025-07-14,Lower Manhattan,19,6.25
+2025-07-14,Lower Manhattan,20,2.48
+2025-07-15,Lower Manhattan,6,111.3
+2025-07-15,Lower Manhattan,7,226.8
+2025-07-15,Lower Manhattan,8,230.04
+2025-07-15,Lower Manhattan,9,228.77
+2025-07-15,Lower Manhattan,10,252.33
+2025-07-15,Lower Manhattan,11,104.49
+2025-07-15,Lower Manhattan,12,100.87
+2025-07-15,Lower Manhattan,13,102.84
+2025-07-15,Lower Manhattan,14,113.62
+2025-07-15,Lower Manhattan,15,120.78
+2025-07-15,Lower Manhattan,16,102.18
+2025-07-15,Lower Manhattan,17,88.98
+2025-07-15,Lower Manhattan,18,54.73
+2025-07-15,Lower Manhattan,19,6.27
+2025-07-15,Lower Manhattan,20,2.48
+2025-07-16,Lower Manhattan,6,111.64
+2025-07-16,Lower Manhattan,7,227.5
+2025-07-16,Lower Manhattan,8,230.75
+2025-07-16,Lower Manhattan,9,229.47
+2025-07-16,Lower Manhattan,10,253.11
+2025-07-16,Lower Manhattan,11,104.82
+2025-07-16,Lower Manhattan,12,101.18
+2025-07-16,Lower Manhattan,13,103.16
+2025-07-16,Lower Manhattan,14,113.97
+2025-07-16,Lower Manhattan,15,121.15
+2025-07-16,Lower Manhattan,16,102.5
+2025-07-16,Lower Manhattan,17,89.26
+2025-07-16,Lower Manhattan,18,54.89
+2025-07-16,Lower Manhattan,19,6.29
+2025-07-16,Lower Manhattan,20,2.49
+2025-07-17,Lower Manhattan,6,111.98
+2025-07-17,Lower Manhattan,7,228.2
+2025-07-17,Lower Manhattan,8,231.46
+2025-07-17,Lower Manhattan,9,230.18
+2025-07-17,Lower Manhattan,10,253.88
+2025-07-17,Lower Manhattan,11,105.14
+2025-07-17,Lower Manhattan,12,101.49
+2025-07-17,Lower Manhattan,13,103.48
+2025-07-17,Lower Manhattan,14,114.32
+2025-07-17,Lower Manhattan,15,121.53
+2025-07-17,Lower Manhattan,16,102.82
+2025-07-17,Lower Manhattan,17,89.53
+2025-07-17,Lower Manhattan,18,55.06
+2025-07-17,Lower Manhattan,19,6.31
+2025-07-17,Lower Manhattan,20,2.5
+2025-07-18,Lower Manhattan,6,112.33
+2025-07-18,Lower Manhattan,7,228.9
+2025-07-18,Lower Manhattan,8,232.17
+2025-07-18,Lower Manhattan,9,230.89
+2025-07-18,Lower Manhattan,10,254.66
+2025-07-18,Lower Manhattan,11,105.46
+2025-07-18,Lower Manhattan,12,101.8
+2025-07-18,Lower Manhattan,13,103.79
+2025-07-18,Lower Manhattan,14,114.67
+2025-07-18,Lower Manhattan,15,121.9
+2025-07-18,Lower Manhattan,16,103.13
+2025-07-18,Lower Manhattan,17,89.81
+2025-07-18,Lower Manhattan,18,55.23
+2025-07-18,Lower Manhattan,19,6.33
+2025-07-18,Lower Manhattan,20,2.51
+2025-07-19,Lower Manhattan,6,112.67
+2025-07-19,Lower Manhattan,7,229.6
+2025-07-19,Lower Manhattan,8,232.88
+2025-07-19,Lower Manhattan,9,231.59
+2025-07-19,Lower Manhattan,10,255.44
+2025-07-19,Lower Manhattan,11,105.78
+2025-07-19,Lower Manhattan,12,102.11
+2025-07-19,Lower Manhattan,13,104.11
+2025-07-19,Lower Manhattan,14,115.02
+2025-07-19,Lower Manhattan,15,122.27
+2025-07-19,Lower Manhattan,16,103.45
+2025-07-19,Lower Manhattan,17,90.08
+2025-07-19,Lower Manhattan,18,55.4
+2025-07-19,Lower Manhattan,19,6.35
+2025-07-19,Lower Manhattan,20,2.51
+2025-07-20,Lower Manhattan,6,113.02
+2025-07-20,Lower Manhattan,7,230.3
+2025-07-20,Lower Manhattan,8,233.59
+2025-07-20,Lower Manhattan,9,232.3
+2025-07-20,Lower Manhattan,10,256.22
+2025-07-20,Lower Manhattan,11,106.11
+2025-07-20,Lower Manhattan,12,102.42
+2025-07-20,Lower Manhattan,13,104.43
+2025-07-20,Lower Manhattan,14,115.37
+2025-07-20,Lower Manhattan,15,122.65
+2025-07-20,Lower Manhattan,16,103.76
+2025-07-20,Lower Manhattan,17,90.36
+2025-07-20,Lower Manhattan,18,55.57
+2025-07-20,Lower Manhattan,19,6.37
+2025-07-20,Lower Manhattan,20,2.52
+2025-07-21,Lower Manhattan,6,113.36
+2025-07-21,Lower Manhattan,7,231.0
+2025-07-21,Lower Manhattan,8,234.3
+2025-07-21,Lower Manhattan,9,233.01
+2025-07-21,Lower Manhattan,10,257.0
+2025-07-21,Lower Manhattan,11,106.43
+2025-07-21,Lower Manhattan,12,102.74
+2025-07-21,Lower Manhattan,13,104.75
+2025-07-21,Lower Manhattan,14,115.72
+2025-07-21,Lower Manhattan,15,123.02
+2025-07-21,Lower Manhattan,16,104.08
+2025-07-21,Lower Manhattan,17,90.63
+2025-07-21,Lower Manhattan,18,55.74
+2025-07-21,Lower Manhattan,19,6.39
+2025-07-21,Lower Manhattan,20,2.53
+2025-07-22,Lower Manhattan,6,113.7
+2025-07-22,Lower Manhattan,7,231.7
+2025-07-22,Lower Manhattan,8,235.01
+2025-07-22,Lower Manhattan,9,233.71
+2025-07-22,Lower Manhattan,10,257.78
+2025-07-22,Lower Manhattan,11,106.75
+2025-07-22,Lower Manhattan,12,103.05
+2025-07-22,Lower Manhattan,13,105.06
+2025-07-22,Lower Manhattan,14,116.07
+2025-07-22,Lower Manhattan,15,123.39
+2025-07-22,Lower Manhattan,16,104.39
+2025-07-22,Lower Manhattan,17,90.91
+2025-07-22,Lower Manhattan,18,55.91
+2025-07-22,Lower Manhattan,19,6.41
+2025-07-22,Lower Manhattan,20,2.54
+2025-07-23,Lower Manhattan,6,114.05
+2025-07-23,Lower Manhattan,7,232.4
+2025-07-23,Lower Manhattan,8,235.72
+2025-07-23,Lower Manhattan,9,234.42
+2025-07-23,Lower Manhattan,10,258.56
+2025-07-23,Lower Manhattan,11,107.08
+2025-07-23,Lower Manhattan,12,103.36
+2025-07-23,Lower Manhattan,13,105.38
+2025-07-23,Lower Manhattan,14,116.42
+2025-07-23,Lower Manhattan,15,123.76
+2025-07-23,Lower Manhattan,16,104.71
+2025-07-23,Lower Manhattan,17,91.18
+2025-07-23,Lower Manhattan,18,56.08
+2025-07-23,Lower Manhattan,19,6.42
+2025-07-23,Lower Manhattan,20,2.55
+2025-07-24,Lower Manhattan,6,114.39
+2025-07-24,Lower Manhattan,7,233.1
+2025-07-24,Lower Manhattan,8,236.43
+2025-07-24,Lower Manhattan,9,235.12
+2025-07-24,Lower Manhattan,10,259.34
+2025-07-24,Lower Manhattan,11,107.4
+2025-07-24,Lower Manhattan,12,103.67
+2025-07-24,Lower Manhattan,13,105.7
+2025-07-24,Lower Manhattan,14,116.77
+2025-07-24,Lower Manhattan,15,124.14
+2025-07-24,Lower Manhattan,16,105.02
+2025-07-24,Lower Manhattan,17,91.46
+2025-07-24,Lower Manhattan,18,56.25
+2025-07-24,Lower Manhattan,19,6.44
+2025-07-24,Lower Manhattan,20,2.55
+2025-07-25,Lower Manhattan,6,114.73
+2025-07-25,Lower Manhattan,7,233.8
+2025-07-25,Lower Manhattan,8,237.14
+2025-07-25,Lower Manhattan,9,235.83
+2025-07-25,Lower Manhattan,10,260.12
+2025-07-25,Lower Manhattan,11,107.72
+2025-07-25,Lower Manhattan,12,103.98
+2025-07-25,Lower Manhattan,13,106.02
+2025-07-25,Lower Manhattan,14,117.12
+2025-07-25,Lower Manhattan,15,124.51
+2025-07-25,Lower Manhattan,16,105.34
+2025-07-25,Lower Manhattan,17,91.73
+2025-07-25,Lower Manhattan,18,56.41
+2025-07-25,Lower Manhattan,19,6.46
+2025-07-25,Lower Manhattan,20,2.56
+2025-07-26,Lower Manhattan,6,115.08
+2025-07-26,Lower Manhattan,7,234.5
+2025-07-26,Lower Manhattan,8,237.85
+2025-07-26,Lower Manhattan,9,236.54
+2025-07-26,Lower Manhattan,10,260.9
+2025-07-26,Lower Manhattan,11,108.04
+2025-07-26,Lower Manhattan,12,104.29
+2025-07-26,Lower Manhattan,13,106.33
+2025-07-26,Lower Manhattan,14,117.48
+2025-07-26,Lower Manhattan,15,124.88
+2025-07-26,Lower Manhattan,16,105.66
+2025-07-26,Lower Manhattan,17,92.01
+2025-07-26,Lower Manhattan,18,56.58
+2025-07-26,Lower Manhattan,19,6.48
+2025-07-26,Lower Manhattan,20,2.57
+2025-07-27,Lower Manhattan,6,115.42
+2025-07-27,Lower Manhattan,7,235.2
+2025-07-27,Lower Manhattan,8,238.56
+2025-07-27,Lower Manhattan,9,237.24
+2025-07-27,Lower Manhattan,10,261.68
+2025-07-27,Lower Manhattan,11,108.37
+2025-07-27,Lower Manhattan,12,104.6
+2025-07-27,Lower Manhattan,13,106.65
+2025-07-27,Lower Manhattan,14,117.83
+2025-07-27,Lower Manhattan,15,125.26
+2025-07-27,Lower Manhattan,16,105.97
+2025-07-27,Lower Manhattan,17,92.28
+2025-07-27,Lower Manhattan,18,56.75
+2025-07-27,Lower Manhattan,19,6.5
+2025-07-27,Lower Manhattan,20,2.58
+2025-07-28,Lower Manhattan,6,115.77
+2025-07-28,Lower Manhattan,7,235.9
+2025-07-28,Lower Manhattan,8,239.27
+2025-07-28,Lower Manhattan,9,237.95
+2025-07-28,Lower Manhattan,10,262.46
+2025-07-28,Lower Manhattan,11,108.69
+2025-07-28,Lower Manhattan,12,104.92
+2025-07-28,Lower Manhattan,13,106.97
+2025-07-28,Lower Manhattan,14,118.18
+2025-07-28,Lower Manhattan,15,125.63
+2025-07-28,Lower Manhattan,16,106.29
+2025-07-28,Lower Manhattan,17,92.56
+2025-07-28,Lower Manhattan,18,56.92
+2025-07-28,Lower Manhattan,19,6.52
+2025-07-28,Lower Manhattan,20,2.58
+2025-07-29,Lower Manhattan,6,116.11
+2025-07-29,Lower Manhattan,7,236.6
+2025-07-29,Lower Manhattan,8,239.98
+2025-07-29,Lower Manhattan,9,238.66
+2025-07-29,Lower Manhattan,10,263.23
+2025-07-29,Lower Manhattan,11,109.01
+2025-07-29,Lower Manhattan,12,105.23
+2025-07-29,Lower Manhattan,13,107.29
+2025-07-29,Lower Manhattan,14,118.53
+2025-07-29,Lower Manhattan,15,126.0
+2025-07-29,Lower Manhattan,16,106.6
+2025-07-29,Lower Manhattan,17,92.83
+2025-07-29,Lower Manhattan,18,57.09
+2025-07-29,Lower Manhattan,19,6.54
+2025-07-29,Lower Manhattan,20,2.59
+2025-07-30,Lower Manhattan,6,116.45
+2025-07-30,Lower Manhattan,7,237.3
+2025-07-30,Lower Manhattan,8,240.69
+2025-07-30,Lower Manhattan,9,239.36
+2025-07-30,Lower Manhattan,10,264.01
+2025-07-30,Lower Manhattan,11,109.33
+2025-07-30,Lower Manhattan,12,105.54
+2025-07-30,Lower Manhattan,13,107.6
+2025-07-30,Lower Manhattan,14,118.88
+2025-07-30,Lower Manhattan,15,126.38
+2025-07-30,Lower Manhattan,16,106.92
+2025-07-30,Lower Manhattan,17,93.1
+2025-07-30,Lower Manhattan,18,57.26
+2025-07-30,Lower Manhattan,19,6.56
+2025-07-30,Lower Manhattan,20,2.6
+2025-07-01,Hell's Kitchen,6,67.26
+2025-07-01,Hell's Kitchen,7,132.78
+2025-07-01,Hell's Kitchen,8,252.3
+2025-07-01,Hell's Kitchen,9,274.22
+2025-07-01,Hell's Kitchen,10,277.23
+2025-07-01,Hell's Kitchen,11,162.25
+2025-07-01,Hell's Kitchen,12,97.02
+2025-07-01,Hell's Kitchen,13,103.47
+2025-07-01,Hell's Kitchen,14,102.68
+2025-07-01,Hell's Kitchen,15,92.48
+2025-07-01,Hell's Kitchen,16,96.49
+2025-07-01,Hell's Kitchen,17,103.57
+2025-07-01,Hell's Kitchen,18,99.69
+2025-07-01,Hell's Kitchen,19,92.21
+2025-07-01,Hell's Kitchen,20,25.04
+2025-07-02,Hell's Kitchen,6,67.77
+2025-07-02,Hell's Kitchen,7,133.77
+2025-07-02,Hell's Kitchen,8,254.19
+2025-07-02,Hell's Kitchen,9,276.28
+2025-07-02,Hell's Kitchen,10,279.31
+2025-07-02,Hell's Kitchen,11,163.47
+2025-07-02,Hell's Kitchen,12,97.75
+2025-07-02,Hell's Kitchen,13,104.25
+2025-07-02,Hell's Kitchen,14,103.45
+2025-07-02,Hell's Kitchen,15,93.18
+2025-07-02,Hell's Kitchen,16,97.22
+2025-07-02,Hell's Kitchen,17,104.35
+2025-07-02,Hell's Kitchen,18,100.44
+2025-07-02,Hell's Kitchen,19,92.9
+2025-07-02,Hell's Kitchen,20,25.23
+2025-07-03,Hell's Kitchen,6,67.42
+2025-07-03,Hell's Kitchen,7,133.08
+2025-07-03,Hell's Kitchen,8,252.87
+2025-07-03,Hell's Kitchen,9,274.84
+2025-07-03,Hell's Kitchen,10,277.86
+2025-07-03,Hell's Kitchen,11,162.62
+2025-07-03,Hell's Kitchen,12,97.24
+2025-07-03,Hell's Kitchen,13,103.71
+2025-07-03,Hell's Kitchen,14,102.91
+2025-07-03,Hell's Kitchen,15,92.69
+2025-07-03,Hell's Kitchen,16,96.71
+2025-07-03,Hell's Kitchen,17,103.81
+2025-07-03,Hell's Kitchen,18,99.92
+2025-07-03,Hell's Kitchen,19,92.42
+2025-07-03,Hell's Kitchen,20,25.1
+2025-07-04,Hell's Kitchen,6,69.34
+2025-07-04,Hell's Kitchen,7,136.87
+2025-07-04,Hell's Kitchen,8,260.08
+2025-07-04,Hell's Kitchen,9,282.68
+2025-07-04,Hell's Kitchen,10,285.78
+2025-07-04,Hell's Kitchen,11,167.26
+2025-07-04,Hell's Kitchen,12,100.01
+2025-07-04,Hell's Kitchen,13,106.66
+2025-07-04,Hell's Kitchen,14,105.85
+2025-07-04,Hell's Kitchen,15,95.34
+2025-07-04,Hell's Kitchen,16,99.47
+2025-07-04,Hell's Kitchen,17,106.77
+2025-07-04,Hell's Kitchen,18,102.77
+2025-07-04,Hell's Kitchen,19,95.05
+2025-07-04,Hell's Kitchen,20,25.81
+2025-07-05,Hell's Kitchen,6,67.98
+2025-07-05,Hell's Kitchen,7,134.2
+2025-07-05,Hell's Kitchen,8,255.0
+2025-07-05,Hell's Kitchen,9,277.16
+2025-07-05,Hell's Kitchen,10,280.2
+2025-07-05,Hell's Kitchen,11,163.99
+2025-07-05,Hell's Kitchen,12,98.06
+2025-07-05,Hell's Kitchen,13,104.58
+2025-07-05,Hell's Kitchen,14,103.78
+2025-07-05,Hell's Kitchen,15,93.47
+2025-07-05,Hell's Kitchen,16,97.53
+2025-07-05,Hell's Kitchen,17,104.68
+2025-07-05,Hell's Kitchen,18,100.76
+2025-07-05,Hell's Kitchen,19,93.2
+2025-07-05,Hell's Kitchen,20,25.31
+2025-07-06,Hell's Kitchen,6,67.61
+2025-07-06,Hell's Kitchen,7,133.46
+2025-07-06,Hell's Kitchen,8,253.6
+2025-07-06,Hell's Kitchen,9,275.64
+2025-07-06,Hell's Kitchen,10,278.66
+2025-07-06,Hell's Kitchen,11,163.09
+2025-07-06,Hell's Kitchen,12,97.52
+2025-07-06,Hell's Kitchen,13,104.01
+2025-07-06,Hell's Kitchen,14,103.21
+2025-07-06,Hell's Kitchen,15,92.96
+2025-07-06,Hell's Kitchen,16,96.99
+2025-07-06,Hell's Kitchen,17,104.11
+2025-07-06,Hell's Kitchen,18,100.21
+2025-07-06,Hell's Kitchen,19,92.68
+2025-07-06,Hell's Kitchen,20,25.17
+2025-07-07,Hell's Kitchen,6,69.3
+2025-07-07,Hell's Kitchen,7,136.79
+2025-07-07,Hell's Kitchen,8,259.92
+2025-07-07,Hell's Kitchen,9,282.5
+2025-07-07,Hell's Kitchen,10,285.6
+2025-07-07,Hell's Kitchen,11,167.15
+2025-07-07,Hell's Kitchen,12,99.95
+2025-07-07,Hell's Kitchen,13,106.6
+2025-07-07,Hell's Kitchen,14,105.78
+2025-07-07,Hell's Kitchen,15,95.28
+2025-07-07,Hell's Kitchen,16,99.41
+2025-07-07,Hell's Kitchen,17,106.7
+2025-07-07,Hell's Kitchen,18,102.7
+2025-07-07,Hell's Kitchen,19,94.99
+2025-07-07,Hell's Kitchen,20,25.8
+2025-07-08,Hell's Kitchen,6,69.11
+2025-07-08,Hell's Kitchen,7,136.43
+2025-07-08,Hell's Kitchen,8,259.24
+2025-07-08,Hell's Kitchen,9,281.77
+2025-07-08,Hell's Kitchen,10,284.86
+2025-07-08,Hell's Kitchen,11,166.72
+2025-07-08,Hell's Kitchen,12,99.69
+2025-07-08,Hell's Kitchen,13,106.32
+2025-07-08,Hell's Kitchen,14,105.5
+2025-07-08,Hell's Kitchen,15,95.03
+2025-07-08,Hell's Kitchen,16,99.15
+2025-07-08,Hell's Kitchen,17,106.43
+2025-07-08,Hell's Kitchen,18,102.44
+2025-07-08,Hell's Kitchen,19,94.75
+2025-07-08,Hell's Kitchen,20,25.73
+2025-07-09,Hell's Kitchen,6,69.62
+2025-07-09,Hell's Kitchen,7,137.43
+2025-07-09,Hell's Kitchen,8,261.14
+2025-07-09,Hell's Kitchen,9,283.83
+2025-07-09,Hell's Kitchen,10,286.94
+2025-07-09,Hell's Kitchen,11,167.94
+2025-07-09,Hell's Kitchen,12,100.42
+2025-07-09,Hell's Kitchen,13,107.09
+2025-07-09,Hell's Kitchen,14,106.28
+2025-07-09,Hell's Kitchen,15,95.72
+2025-07-09,Hell's Kitchen,16,99.87
+2025-07-09,Hell's Kitchen,17,107.2
+2025-07-09,Hell's Kitchen,18,103.18
+2025-07-09,Hell's Kitchen,19,95.44
+2025-07-09,Hell's Kitchen,20,25.92
+2025-07-10,Hell's Kitchen,6,69.27
+2025-07-10,Hell's Kitchen,7,136.73
+2025-07-10,Hell's Kitchen,8,259.82
+2025-07-10,Hell's Kitchen,9,282.39
+2025-07-10,Hell's Kitchen,10,285.49
+2025-07-10,Hell's Kitchen,11,167.08
+2025-07-10,Hell's Kitchen,12,99.91
+2025-07-10,Hell's Kitchen,13,106.55
+2025-07-10,Hell's Kitchen,14,105.74
+2025-07-10,Hell's Kitchen,15,95.24
+2025-07-10,Hell's Kitchen,16,99.37
+2025-07-10,Hell's Kitchen,17,106.66
+2025-07-10,Hell's Kitchen,18,102.66
+2025-07-10,Hell's Kitchen,19,94.95
+2025-07-10,Hell's Kitchen,20,25.79
+2025-07-11,Hell's Kitchen,6,71.19
+2025-07-11,Hell's Kitchen,7,140.53
+2025-07-11,Hell's Kitchen,8,267.02
+2025-07-11,Hell's Kitchen,9,290.22
+2025-07-11,Hell's Kitchen,10,293.41
+2025-07-11,Hell's Kitchen,11,171.72
+2025-07-11,Hell's Kitchen,12,102.68
+2025-07-11,Hell's Kitchen,13,109.51
+2025-07-11,Hell's Kitchen,14,108.67
+2025-07-11,Hell's Kitchen,15,97.88
+2025-07-11,Hell's Kitchen,16,102.12
+2025-07-11,Hell's Kitchen,17,109.62
+2025-07-11,Hell's Kitchen,18,105.51
+2025-07-11,Hell's Kitchen,19,97.59
+2025-07-11,Hell's Kitchen,20,26.5
+2025-07-12,Hell's Kitchen,6,69.83
+2025-07-12,Hell's Kitchen,7,137.85
+2025-07-12,Hell's Kitchen,8,261.95
+2025-07-12,Hell's Kitchen,9,284.7
+2025-07-12,Hell's Kitchen,10,287.83
+2025-07-12,Hell's Kitchen,11,168.45
+2025-07-12,Hell's Kitchen,12,100.73
+2025-07-12,Hell's Kitchen,13,107.43
+2025-07-12,Hell's Kitchen,14,106.6
+2025-07-12,Hell's Kitchen,15,96.02
+2025-07-12,Hell's Kitchen,16,100.18
+2025-07-12,Hell's Kitchen,17,107.53
+2025-07-12,Hell's Kitchen,18,103.5
+2025-07-12,Hell's Kitchen,19,95.73
+2025-07-12,Hell's Kitchen,20,26.0
+2025-07-13,Hell's Kitchen,6,69.46
+2025-07-13,Hell's Kitchen,7,137.12
+2025-07-13,Hell's Kitchen,8,260.55
+2025-07-13,Hell's Kitchen,9,283.18
+2025-07-13,Hell's Kitchen,10,286.29
+2025-07-13,Hell's Kitchen,11,167.55
+2025-07-13,Hell's Kitchen,12,100.19
+2025-07-13,Hell's Kitchen,13,106.85
+2025-07-13,Hell's Kitchen,14,106.03
+2025-07-13,Hell's Kitchen,15,95.51
+2025-07-13,Hell's Kitchen,16,99.65
+2025-07-13,Hell's Kitchen,17,106.96
+2025-07-13,Hell's Kitchen,18,102.95
+2025-07-13,Hell's Kitchen,19,95.22
+2025-07-13,Hell's Kitchen,20,25.86
+2025-07-14,Hell's Kitchen,6,71.15
+2025-07-14,Hell's Kitchen,7,140.44
+2025-07-14,Hell's Kitchen,8,266.86
+2025-07-14,Hell's Kitchen,9,290.05
+2025-07-14,Hell's Kitchen,10,293.23
+2025-07-14,Hell's Kitchen,11,171.62
+2025-07-14,Hell's Kitchen,12,102.62
+2025-07-14,Hell's Kitchen,13,109.44
+2025-07-14,Hell's Kitchen,14,108.61
+2025-07-14,Hell's Kitchen,15,97.82
+2025-07-14,Hell's Kitchen,16,102.06
+2025-07-14,Hell's Kitchen,17,109.55
+2025-07-14,Hell's Kitchen,18,105.45
+2025-07-14,Hell's Kitchen,19,97.53
+2025-07-14,Hell's Kitchen,20,26.49
+2025-07-15,Hell's Kitchen,6,70.97
+2025-07-15,Hell's Kitchen,7,140.08
+2025-07-15,Hell's Kitchen,8,266.19
+2025-07-15,Hell's Kitchen,9,289.31
+2025-07-15,Hell's Kitchen,10,292.49
+2025-07-15,Hell's Kitchen,11,171.18
+2025-07-15,Hell's Kitchen,12,102.36
+2025-07-15,Hell's Kitchen,13,109.16
+2025-07-15,Hell's Kitchen,14,108.33
+2025-07-15,Hell's Kitchen,15,97.57
+2025-07-15,Hell's Kitchen,16,101.8
+2025-07-15,Hell's Kitchen,17,109.27
+2025-07-15,Hell's Kitchen,18,105.18
+2025-07-15,Hell's Kitchen,19,97.28
+2025-07-15,Hell's Kitchen,20,26.42
+2025-07-16,Hell's Kitchen,6,71.47
+2025-07-16,Hell's Kitchen,7,141.08
+2025-07-16,Hell's Kitchen,8,268.08
+2025-07-16,Hell's Kitchen,9,291.37
+2025-07-16,Hell's Kitchen,10,294.57
+2025-07-16,Hell's Kitchen,11,172.4
+2025-07-16,Hell's Kitchen,12,103.08
+2025-07-16,Hell's Kitchen,13,109.94
+2025-07-16,Hell's Kitchen,14,109.1
+2025-07-16,Hell's Kitchen,15,98.27
+2025-07-16,Hell's Kitchen,16,102.53
+2025-07-16,Hell's Kitchen,17,110.05
+2025-07-16,Hell's Kitchen,18,105.93
+2025-07-16,Hell's Kitchen,19,97.97
+2025-07-16,Hell's Kitchen,20,26.61
+2025-07-17,Hell's Kitchen,6,71.12
+2025-07-17,Hell's Kitchen,7,140.39
+2025-07-17,Hell's Kitchen,8,266.76
+2025-07-17,Hell's Kitchen,9,289.93
+2025-07-17,Hell's Kitchen,10,293.12
+2025-07-17,Hell's Kitchen,11,171.55
+2025-07-17,Hell's Kitchen,12,102.58
+2025-07-17,Hell's Kitchen,13,109.4
+2025-07-17,Hell's Kitchen,14,108.56
+2025-07-17,Hell's Kitchen,15,97.78
+2025-07-17,Hell's Kitchen,16,102.02
+2025-07-17,Hell's Kitchen,17,109.51
+2025-07-17,Hell's Kitchen,18,105.41
+2025-07-17,Hell's Kitchen,19,97.49
+2025-07-17,Hell's Kitchen,20,26.48
+2025-07-18,Hell's Kitchen,6,73.04
+2025-07-18,Hell's Kitchen,7,144.18
+2025-07-18,Hell's Kitchen,8,273.97
+2025-07-18,Hell's Kitchen,9,297.77
+2025-07-18,Hell's Kitchen,10,301.04
+2025-07-18,Hell's Kitchen,11,176.19
+2025-07-18,Hell's Kitchen,12,105.35
+2025-07-18,Hell's Kitchen,13,112.36
+2025-07-18,Hell's Kitchen,14,111.5
+2025-07-18,Hell's Kitchen,15,100.43
+2025-07-18,Hell's Kitchen,16,104.78
+2025-07-18,Hell's Kitchen,17,112.47
+2025-07-18,Hell's Kitchen,18,108.25
+2025-07-18,Hell's Kitchen,19,100.13
+2025-07-18,Hell's Kitchen,20,27.19
+2025-07-19,Hell's Kitchen,6,71.69
+2025-07-19,Hell's Kitchen,7,141.51
+2025-07-19,Hell's Kitchen,8,268.89
+2025-07-19,Hell's Kitchen,9,292.25
+2025-07-19,Hell's Kitchen,10,295.46
+2025-07-19,Hell's Kitchen,11,172.92
+2025-07-19,Hell's Kitchen,12,103.4
+2025-07-19,Hell's Kitchen,13,110.27
+2025-07-19,Hell's Kitchen,14,109.43
+2025-07-19,Hell's Kitchen,15,98.56
+2025-07-19,Hell's Kitchen,16,102.84
+2025-07-19,Hell's Kitchen,17,110.38
+2025-07-19,Hell's Kitchen,18,106.25
+2025-07-19,Hell's Kitchen,19,98.27
+2025-07-19,Hell's Kitchen,20,26.69
+2025-07-20,Hell's Kitchen,6,71.31
+2025-07-20,Hell's Kitchen,7,140.77
+2025-07-20,Hell's Kitchen,8,267.49
+2025-07-20,Hell's Kitchen,9,290.73
+2025-07-20,Hell's Kitchen,10,293.92
+2025-07-20,Hell's Kitchen,11,172.02
+2025-07-20,Hell's Kitchen,12,102.86
+2025-07-20,Hell's Kitchen,13,109.7
+2025-07-20,Hell's Kitchen,14,108.86
+2025-07-20,Hell's Kitchen,15,98.05
+2025-07-20,Hell's Kitchen,16,102.3
+2025-07-20,Hell's Kitchen,17,109.81
+2025-07-20,Hell's Kitchen,18,105.69
+2025-07-20,Hell's Kitchen,19,97.76
+2025-07-20,Hell's Kitchen,20,26.55
+2025-07-21,Hell's Kitchen,6,73.0
+2025-07-21,Hell's Kitchen,7,144.09
+2025-07-21,Hell's Kitchen,8,273.81
+2025-07-21,Hell's Kitchen,9,297.59
+2025-07-21,Hell's Kitchen,10,300.86
+2025-07-21,Hell's Kitchen,11,176.08
+2025-07-21,Hell's Kitchen,12,105.29
+2025-07-21,Hell's Kitchen,13,112.29
+2025-07-21,Hell's Kitchen,14,111.43
+2025-07-21,Hell's Kitchen,15,100.37
+2025-07-21,Hell's Kitchen,16,104.72
+2025-07-21,Hell's Kitchen,17,112.4
+2025-07-21,Hell's Kitchen,18,108.19
+2025-07-21,Hell's Kitchen,19,100.07
+2025-07-21,Hell's Kitchen,20,27.18
+2025-07-22,Hell's Kitchen,6,72.82
+2025-07-22,Hell's Kitchen,7,143.74
+2025-07-22,Hell's Kitchen,8,273.13
+2025-07-22,Hell's Kitchen,9,296.86
+2025-07-22,Hell's Kitchen,10,300.12
+2025-07-22,Hell's Kitchen,11,175.65
+2025-07-22,Hell's Kitchen,12,105.03
+2025-07-22,Hell's Kitchen,13,112.01
+2025-07-22,Hell's Kitchen,14,111.15
+2025-07-22,Hell's Kitchen,15,100.12
+2025-07-22,Hell's Kitchen,16,104.46
+2025-07-22,Hell's Kitchen,17,112.12
+2025-07-22,Hell's Kitchen,18,107.92
+2025-07-22,Hell's Kitchen,19,99.82
+2025-07-22,Hell's Kitchen,20,27.11
+2025-07-23,Hell's Kitchen,6,73.32
+2025-07-23,Hell's Kitchen,7,144.73
+2025-07-23,Hell's Kitchen,8,275.02
+2025-07-23,Hell's Kitchen,9,298.92
+2025-07-23,Hell's Kitchen,10,302.2
+2025-07-23,Hell's Kitchen,11,176.86
+2025-07-23,Hell's Kitchen,12,105.75
+2025-07-23,Hell's Kitchen,13,112.79
+2025-07-23,Hell's Kitchen,14,111.93
+2025-07-23,Hell's Kitchen,15,100.81
+2025-07-23,Hell's Kitchen,16,105.18
+2025-07-23,Hell's Kitchen,17,112.9
+2025-07-23,Hell's Kitchen,18,108.67
+2025-07-23,Hell's Kitchen,19,100.51
+2025-07-23,Hell's Kitchen,20,27.3
+2025-07-24,Hell's Kitchen,6,72.97
+2025-07-24,Hell's Kitchen,7,144.04
+2025-07-24,Hell's Kitchen,8,273.7
+2025-07-24,Hell's Kitchen,9,297.48
+2025-07-24,Hell's Kitchen,10,300.74
+2025-07-24,Hell's Kitchen,11,176.01
+2025-07-24,Hell's Kitchen,12,105.25
+2025-07-24,Hell's Kitchen,13,112.25
+2025-07-24,Hell's Kitchen,14,111.39
+2025-07-24,Hell's Kitchen,15,100.33
+2025-07-24,Hell's Kitchen,16,104.68
+2025-07-24,Hell's Kitchen,17,112.36
+2025-07-24,Hell's Kitchen,18,108.15
+2025-07-24,Hell's Kitchen,19,100.03
+2025-07-24,Hell's Kitchen,20,27.17
+2025-07-25,Hell's Kitchen,6,74.89
+2025-07-25,Hell's Kitchen,7,147.83
+2025-07-25,Hell's Kitchen,8,280.91
+2025-07-25,Hell's Kitchen,9,305.31
+2025-07-25,Hell's Kitchen,10,308.67
+2025-07-25,Hell's Kitchen,11,180.65
+2025-07-25,Hell's Kitchen,12,108.02
+2025-07-25,Hell's Kitchen,13,115.2
+2025-07-25,Hell's Kitchen,14,114.32
+2025-07-25,Hell's Kitchen,15,102.97
+2025-07-25,Hell's Kitchen,16,107.43
+2025-07-25,Hell's Kitchen,17,115.32
+2025-07-25,Hell's Kitchen,18,111.0
+2025-07-25,Hell's Kitchen,19,102.66
+2025-07-25,Hell's Kitchen,20,27.88
+2025-07-26,Hell's Kitchen,6,73.54
+2025-07-26,Hell's Kitchen,7,145.16
+2025-07-26,Hell's Kitchen,8,275.83
+2025-07-26,Hell's Kitchen,9,299.8
+2025-07-26,Hell's Kitchen,10,303.09
+2025-07-26,Hell's Kitchen,11,177.38
+2025-07-26,Hell's Kitchen,12,106.07
+2025-07-26,Hell's Kitchen,13,113.12
+2025-07-26,Hell's Kitchen,14,112.25
+2025-07-26,Hell's Kitchen,15,101.11
+2025-07-26,Hell's Kitchen,16,105.49
+2025-07-26,Hell's Kitchen,17,113.23
+2025-07-26,Hell's Kitchen,18,108.99
+2025-07-26,Hell's Kitchen,19,100.81
+2025-07-26,Hell's Kitchen,20,27.38
+2025-07-27,Hell's Kitchen,6,73.16
+2025-07-27,Hell's Kitchen,7,144.42
+2025-07-27,Hell's Kitchen,8,274.43
+2025-07-27,Hell's Kitchen,9,298.27
+2025-07-27,Hell's Kitchen,10,301.55
+2025-07-27,Hell's Kitchen,11,176.48
+2025-07-27,Hell's Kitchen,12,105.53
+2025-07-27,Hell's Kitchen,13,112.55
+2025-07-27,Hell's Kitchen,14,111.68
+2025-07-27,Hell's Kitchen,15,100.6
+2025-07-27,Hell's Kitchen,16,104.96
+2025-07-27,Hell's Kitchen,17,112.66
+2025-07-27,Hell's Kitchen,18,108.44
+2025-07-27,Hell's Kitchen,19,100.3
+2025-07-27,Hell's Kitchen,20,27.24
+2025-07-28,Hell's Kitchen,6,74.85
+2025-07-28,Hell's Kitchen,7,147.75
+2025-07-28,Hell's Kitchen,8,280.75
+2025-07-28,Hell's Kitchen,9,305.14
+2025-07-28,Hell's Kitchen,10,308.49
+2025-07-28,Hell's Kitchen,11,180.55
+2025-07-28,Hell's Kitchen,12,107.96
+2025-07-28,Hell's Kitchen,13,115.14
+2025-07-28,Hell's Kitchen,14,114.26
+2025-07-28,Hell's Kitchen,15,102.91
+2025-07-28,Hell's Kitchen,16,107.37
+2025-07-28,Hell's Kitchen,17,115.25
+2025-07-28,Hell's Kitchen,18,110.93
+2025-07-28,Hell's Kitchen,19,102.6
+2025-07-28,Hell's Kitchen,20,27.87
+2025-07-29,Hell's Kitchen,6,74.67
+2025-07-29,Hell's Kitchen,7,147.39
+2025-07-29,Hell's Kitchen,8,280.07
+2025-07-29,Hell's Kitchen,9,304.4
+2025-07-29,Hell's Kitchen,10,307.74
+2025-07-29,Hell's Kitchen,11,180.11
+2025-07-29,Hell's Kitchen,12,107.7
+2025-07-29,Hell's Kitchen,13,114.86
+2025-07-29,Hell's Kitchen,14,113.98
+2025-07-29,Hell's Kitchen,15,102.66
+2025-07-29,Hell's Kitchen,16,107.11
+2025-07-29,Hell's Kitchen,17,114.97
+2025-07-29,Hell's Kitchen,18,110.67
+2025-07-29,Hell's Kitchen,19,102.36
+2025-07-29,Hell's Kitchen,20,27.8
+2025-07-30,Hell's Kitchen,6,75.17
+2025-07-30,Hell's Kitchen,7,148.39
+2025-07-30,Hell's Kitchen,8,281.96
+2025-07-30,Hell's Kitchen,9,306.46
+2025-07-30,Hell's Kitchen,10,309.83
+2025-07-30,Hell's Kitchen,11,181.33
+2025-07-30,Hell's Kitchen,12,108.42
+2025-07-30,Hell's Kitchen,13,115.64
+2025-07-30,Hell's Kitchen,14,114.75
+2025-07-30,Hell's Kitchen,15,103.36
+2025-07-30,Hell's Kitchen,16,107.84
+2025-07-30,Hell's Kitchen,17,115.75
+2025-07-30,Hell's Kitchen,18,111.41
+2025-07-30,Hell's Kitchen,19,103.05
+2025-07-30,Hell's Kitchen,20,27.99

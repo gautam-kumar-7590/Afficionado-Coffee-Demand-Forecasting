@@ -1,0 +1,451 @@
+date,store_location,category,forecast
+2025-07-01,Astoria,Bakery,215.42
+2025-07-02,Astoria,Bakery,216.17
+2025-07-03,Astoria,Bakery,216.93
+2025-07-04,Astoria,Bakery,217.68
+2025-07-05,Astoria,Bakery,218.43
+2025-07-06,Astoria,Bakery,219.18
+2025-07-07,Astoria,Bakery,219.94
+2025-07-08,Astoria,Bakery,220.69
+2025-07-09,Astoria,Bakery,221.44
+2025-07-10,Astoria,Bakery,222.19
+2025-07-11,Astoria,Bakery,222.95
+2025-07-12,Astoria,Bakery,223.7
+2025-07-13,Astoria,Bakery,224.45
+2025-07-14,Astoria,Bakery,225.2
+2025-07-15,Astoria,Bakery,225.95
+2025-07-16,Astoria,Bakery,226.71
+2025-07-17,Astoria,Bakery,227.46
+2025-07-18,Astoria,Bakery,228.21
+2025-07-19,Astoria,Bakery,228.96
+2025-07-20,Astoria,Bakery,229.72
+2025-07-21,Astoria,Bakery,230.47
+2025-07-22,Astoria,Bakery,231.22
+2025-07-23,Astoria,Bakery,231.97
+2025-07-24,Astoria,Bakery,232.73
+2025-07-25,Astoria,Bakery,233.48
+2025-07-26,Astoria,Bakery,234.23
+2025-07-27,Astoria,Bakery,234.98
+2025-07-28,Astoria,Bakery,235.73
+2025-07-29,Astoria,Bakery,236.49
+2025-07-30,Astoria,Bakery,237.24
+2025-07-01,Astoria,Coffee,774.29
+2025-07-02,Astoria,Coffee,776.87
+2025-07-03,Astoria,Coffee,779.44
+2025-07-04,Astoria,Coffee,782.01
+2025-07-05,Astoria,Coffee,784.58
+2025-07-06,Astoria,Coffee,787.15
+2025-07-07,Astoria,Coffee,789.72
+2025-07-08,Astoria,Coffee,792.29
+2025-07-09,Astoria,Coffee,794.86
+2025-07-10,Astoria,Coffee,797.43
+2025-07-11,Astoria,Coffee,800.0
+2025-07-12,Astoria,Coffee,802.58
+2025-07-13,Astoria,Coffee,805.15
+2025-07-14,Astoria,Coffee,807.72
+2025-07-15,Astoria,Coffee,810.29
+2025-07-16,Astoria,Coffee,812.86
+2025-07-17,Astoria,Coffee,815.43
+2025-07-18,Astoria,Coffee,818.0
+2025-07-19,Astoria,Coffee,820.57
+2025-07-20,Astoria,Coffee,823.14
+2025-07-21,Astoria,Coffee,825.71
+2025-07-22,Astoria,Coffee,828.29
+2025-07-23,Astoria,Coffee,830.86
+2025-07-24,Astoria,Coffee,833.43
+2025-07-25,Astoria,Coffee,836.0
+2025-07-26,Astoria,Coffee,838.57
+2025-07-27,Astoria,Coffee,841.14
+2025-07-28,Astoria,Coffee,843.71
+2025-07-29,Astoria,Coffee,846.28
+2025-07-30,Astoria,Coffee,848.85
+2025-07-01,Astoria,Drinking Chocolate,216.55
+2025-07-02,Astoria,Drinking Chocolate,217.21
+2025-07-03,Astoria,Drinking Chocolate,217.86
+2025-07-04,Astoria,Drinking Chocolate,218.52
+2025-07-05,Astoria,Drinking Chocolate,219.18
+2025-07-06,Astoria,Drinking Chocolate,219.84
+2025-07-07,Astoria,Drinking Chocolate,220.5
+2025-07-08,Astoria,Drinking Chocolate,221.16
+2025-07-09,Astoria,Drinking Chocolate,221.82
+2025-07-10,Astoria,Drinking Chocolate,222.48
+2025-07-11,Astoria,Drinking Chocolate,223.14
+2025-07-12,Astoria,Drinking Chocolate,223.8
+2025-07-13,Astoria,Drinking Chocolate,224.46
+2025-07-14,Astoria,Drinking Chocolate,225.12
+2025-07-15,Astoria,Drinking Chocolate,225.78
+2025-07-16,Astoria,Drinking Chocolate,226.44
+2025-07-17,Astoria,Drinking Chocolate,227.1
+2025-07-18,Astoria,Drinking Chocolate,227.76
+2025-07-19,Astoria,Drinking Chocolate,228.42
+2025-07-20,Astoria,Drinking Chocolate,229.08
+2025-07-21,Astoria,Drinking Chocolate,229.74
+2025-07-22,Astoria,Drinking Chocolate,230.4
+2025-07-23,Astoria,Drinking Chocolate,231.06
+2025-07-24,Astoria,Drinking Chocolate,231.72
+2025-07-25,Astoria,Drinking Chocolate,232.38
+2025-07-26,Astoria,Drinking Chocolate,233.04
+2025-07-27,Astoria,Drinking Chocolate,233.7
+2025-07-28,Astoria,Drinking Chocolate,234.36
+2025-07-29,Astoria,Drinking Chocolate,235.02
+2025-07-30,Astoria,Drinking Chocolate,235.68
+2025-07-01,Astoria,Other,87.38
+2025-07-02,Astoria,Other,88.05
+2025-07-03,Astoria,Other,88.71
+2025-07-04,Astoria,Other,89.38
+2025-07-05,Astoria,Other,90.04
+2025-07-06,Astoria,Other,90.7
+2025-07-07,Astoria,Other,91.37
+2025-07-08,Astoria,Other,92.03
+2025-07-09,Astoria,Other,92.7
+2025-07-10,Astoria,Other,93.36
+2025-07-11,Astoria,Other,94.03
+2025-07-12,Astoria,Other,94.69
+2025-07-13,Astoria,Other,95.36
+2025-07-14,Astoria,Other,96.02
+2025-07-15,Astoria,Other,96.69
+2025-07-16,Astoria,Other,97.35
+2025-07-17,Astoria,Other,98.01
+2025-07-18,Astoria,Other,98.68
+2025-07-19,Astoria,Other,99.34
+2025-07-20,Astoria,Other,100.01
+2025-07-21,Astoria,Other,100.67
+2025-07-22,Astoria,Other,101.34
+2025-07-23,Astoria,Other,102.0
+2025-07-24,Astoria,Other,102.67
+2025-07-25,Astoria,Other,103.33
+2025-07-26,Astoria,Other,104.0
+2025-07-27,Astoria,Other,104.66
+2025-07-28,Astoria,Other,105.32
+2025-07-29,Astoria,Other,105.99
+2025-07-30,Astoria,Other,106.65
+2025-07-01,Astoria,Tea,578.18
+2025-07-02,Astoria,Tea,580.06
+2025-07-03,Astoria,Tea,581.93
+2025-07-04,Astoria,Tea,583.8
+2025-07-05,Astoria,Tea,585.68
+2025-07-06,Astoria,Tea,587.55
+2025-07-07,Astoria,Tea,589.42
+2025-07-08,Astoria,Tea,591.3
+2025-07-09,Astoria,Tea,593.17
+2025-07-10,Astoria,Tea,595.05
+2025-07-11,Astoria,Tea,596.92
+2025-07-12,Astoria,Tea,598.79
+2025-07-13,Astoria,Tea,600.67
+2025-07-14,Astoria,Tea,602.54
+2025-07-15,Astoria,Tea,604.41
+2025-07-16,Astoria,Tea,606.29
+2025-07-17,Astoria,Tea,608.16
+2025-07-18,Astoria,Tea,610.04
+2025-07-19,Astoria,Tea,611.91
+2025-07-20,Astoria,Tea,613.78
+2025-07-21,Astoria,Tea,615.66
+2025-07-22,Astoria,Tea,617.53
+2025-07-23,Astoria,Tea,619.4
+2025-07-24,Astoria,Tea,621.28
+2025-07-25,Astoria,Tea,623.15
+2025-07-26,Astoria,Tea,625.02
+2025-07-27,Astoria,Tea,626.9
+2025-07-28,Astoria,Tea,628.77
+2025-07-29,Astoria,Tea,630.65
+2025-07-30,Astoria,Tea,632.52
+2025-07-01,Hell's Kitchen,Bakery,197.7
+2025-07-02,Hell's Kitchen,Bakery,198.37
+2025-07-03,Hell's Kitchen,Bakery,199.03
+2025-07-04,Hell's Kitchen,Bakery,199.7
+2025-07-05,Hell's Kitchen,Bakery,200.37
+2025-07-06,Hell's Kitchen,Bakery,201.03
+2025-07-07,Hell's Kitchen,Bakery,201.7
+2025-07-08,Hell's Kitchen,Bakery,202.37
+2025-07-09,Hell's Kitchen,Bakery,203.04
+2025-07-10,Hell's Kitchen,Bakery,203.7
+2025-07-11,Hell's Kitchen,Bakery,204.37
+2025-07-12,Hell's Kitchen,Bakery,205.04
+2025-07-13,Hell's Kitchen,Bakery,205.7
+2025-07-14,Hell's Kitchen,Bakery,206.37
+2025-07-15,Hell's Kitchen,Bakery,207.04
+2025-07-16,Hell's Kitchen,Bakery,207.71
+2025-07-17,Hell's Kitchen,Bakery,208.37
+2025-07-18,Hell's Kitchen,Bakery,209.04
+2025-07-19,Hell's Kitchen,Bakery,209.71
+2025-07-20,Hell's Kitchen,Bakery,210.37
+2025-07-21,Hell's Kitchen,Bakery,211.04
+2025-07-22,Hell's Kitchen,Bakery,211.71
+2025-07-23,Hell's Kitchen,Bakery,212.38
+2025-07-24,Hell's Kitchen,Bakery,213.04
+2025-07-25,Hell's Kitchen,Bakery,213.71
+2025-07-26,Hell's Kitchen,Bakery,214.38
+2025-07-27,Hell's Kitchen,Bakery,215.04
+2025-07-28,Hell's Kitchen,Bakery,215.71
+2025-07-29,Hell's Kitchen,Bakery,216.38
+2025-07-30,Hell's Kitchen,Bakery,217.05
+2025-07-01,Hell's Kitchen,Coffee,653.29
+2025-07-02,Hell's Kitchen,Coffee,654.8
+2025-07-03,Hell's Kitchen,Coffee,656.3
+2025-07-04,Hell's Kitchen,Coffee,657.81
+2025-07-05,Hell's Kitchen,Coffee,659.31
+2025-07-06,Hell's Kitchen,Coffee,660.81
+2025-07-07,Hell's Kitchen,Coffee,662.32
+2025-07-08,Hell's Kitchen,Coffee,663.82
+2025-07-09,Hell's Kitchen,Coffee,665.33
+2025-07-10,Hell's Kitchen,Coffee,666.83
+2025-07-11,Hell's Kitchen,Coffee,668.34
+2025-07-12,Hell's Kitchen,Coffee,669.84
+2025-07-13,Hell's Kitchen,Coffee,671.34
+2025-07-14,Hell's Kitchen,Coffee,672.85
+2025-07-15,Hell's Kitchen,Coffee,674.35
+2025-07-16,Hell's Kitchen,Coffee,675.86
+2025-07-17,Hell's Kitchen,Coffee,677.36
+2025-07-18,Hell's Kitchen,Coffee,678.87
+2025-07-19,Hell's Kitchen,Coffee,680.37
+2025-07-20,Hell's Kitchen,Coffee,681.88
+2025-07-21,Hell's Kitchen,Coffee,683.38
+2025-07-22,Hell's Kitchen,Coffee,684.88
+2025-07-23,Hell's Kitchen,Coffee,686.39
+2025-07-24,Hell's Kitchen,Coffee,687.89
+2025-07-25,Hell's Kitchen,Coffee,689.4
+2025-07-26,Hell's Kitchen,Coffee,690.9
+2025-07-27,Hell's Kitchen,Coffee,692.41
+2025-07-28,Hell's Kitchen,Coffee,693.91
+2025-07-29,Hell's Kitchen,Coffee,695.41
+2025-07-30,Hell's Kitchen,Coffee,696.92
+2025-07-01,Hell's Kitchen,Drinking Chocolate,191.03
+2025-07-02,Hell's Kitchen,Drinking Chocolate,191.7
+2025-07-03,Hell's Kitchen,Drinking Chocolate,192.37
+2025-07-04,Hell's Kitchen,Drinking Chocolate,193.03
+2025-07-05,Hell's Kitchen,Drinking Chocolate,193.7
+2025-07-06,Hell's Kitchen,Drinking Chocolate,194.37
+2025-07-07,Hell's Kitchen,Drinking Chocolate,195.04
+2025-07-08,Hell's Kitchen,Drinking Chocolate,195.7
+2025-07-09,Hell's Kitchen,Drinking Chocolate,196.37
+2025-07-10,Hell's Kitchen,Drinking Chocolate,197.04
+2025-07-11,Hell's Kitchen,Drinking Chocolate,197.71
+2025-07-12,Hell's Kitchen,Drinking Chocolate,198.37
+2025-07-13,Hell's Kitchen,Drinking Chocolate,199.04
+2025-07-14,Hell's Kitchen,Drinking Chocolate,199.71
+2025-07-15,Hell's Kitchen,Drinking Chocolate,200.37
+2025-07-16,Hell's Kitchen,Drinking Chocolate,201.04
+2025-07-17,Hell's Kitchen,Drinking Chocolate,201.71
+2025-07-18,Hell's Kitchen,Drinking Chocolate,202.38
+2025-07-19,Hell's Kitchen,Drinking Chocolate,203.04
+2025-07-20,Hell's Kitchen,Drinking Chocolate,203.71
+2025-07-21,Hell's Kitchen,Drinking Chocolate,204.38
+2025-07-22,Hell's Kitchen,Drinking Chocolate,205.05
+2025-07-23,Hell's Kitchen,Drinking Chocolate,205.71
+2025-07-24,Hell's Kitchen,Drinking Chocolate,206.38
+2025-07-25,Hell's Kitchen,Drinking Chocolate,207.05
+2025-07-26,Hell's Kitchen,Drinking Chocolate,207.71
+2025-07-27,Hell's Kitchen,Drinking Chocolate,208.38
+2025-07-28,Hell's Kitchen,Drinking Chocolate,209.05
+2025-07-29,Hell's Kitchen,Drinking Chocolate,209.72
+2025-07-30,Hell's Kitchen,Drinking Chocolate,210.38
+2025-07-01,Hell's Kitchen,Other,252.66
+2025-07-02,Hell's Kitchen,Other,254.03
+2025-07-03,Hell's Kitchen,Other,255.4
+2025-07-04,Hell's Kitchen,Other,256.77
+2025-07-05,Hell's Kitchen,Other,258.13
+2025-07-06,Hell's Kitchen,Other,259.5
+2025-07-07,Hell's Kitchen,Other,260.87
+2025-07-08,Hell's Kitchen,Other,262.24
+2025-07-09,Hell's Kitchen,Other,263.61
+2025-07-10,Hell's Kitchen,Other,264.97
+2025-07-11,Hell's Kitchen,Other,266.34
+2025-07-12,Hell's Kitchen,Other,267.71
+2025-07-13,Hell's Kitchen,Other,269.08
+2025-07-14,Hell's Kitchen,Other,270.45
+2025-07-15,Hell's Kitchen,Other,271.81
+2025-07-16,Hell's Kitchen,Other,273.18
+2025-07-17,Hell's Kitchen,Other,274.55
+2025-07-18,Hell's Kitchen,Other,275.92
+2025-07-19,Hell's Kitchen,Other,277.29
+2025-07-20,Hell's Kitchen,Other,278.65
+2025-07-21,Hell's Kitchen,Other,280.02
+2025-07-22,Hell's Kitchen,Other,281.39
+2025-07-23,Hell's Kitchen,Other,282.76
+2025-07-24,Hell's Kitchen,Other,284.13
+2025-07-25,Hell's Kitchen,Other,285.49
+2025-07-26,Hell's Kitchen,Other,286.86
+2025-07-27,Hell's Kitchen,Other,288.23
+2025-07-28,Hell's Kitchen,Other,289.6
+2025-07-29,Hell's Kitchen,Other,290.97
+2025-07-30,Hell's Kitchen,Other,292.33
+2025-07-01,Hell's Kitchen,Tea,434.99
+2025-07-02,Hell's Kitchen,Tea,435.88
+2025-07-03,Hell's Kitchen,Tea,436.77
+2025-07-04,Hell's Kitchen,Tea,437.66
+2025-07-05,Hell's Kitchen,Tea,438.55
+2025-07-06,Hell's Kitchen,Tea,439.44
+2025-07-07,Hell's Kitchen,Tea,440.33
+2025-07-08,Hell's Kitchen,Tea,441.22
+2025-07-09,Hell's Kitchen,Tea,442.11
+2025-07-10,Hell's Kitchen,Tea,443.0
+2025-07-11,Hell's Kitchen,Tea,443.89
+2025-07-12,Hell's Kitchen,Tea,444.78
+2025-07-13,Hell's Kitchen,Tea,445.67
+2025-07-14,Hell's Kitchen,Tea,446.56
+2025-07-15,Hell's Kitchen,Tea,447.45
+2025-07-16,Hell's Kitchen,Tea,448.34
+2025-07-17,Hell's Kitchen,Tea,449.23
+2025-07-18,Hell's Kitchen,Tea,450.12
+2025-07-19,Hell's Kitchen,Tea,451.01
+2025-07-20,Hell's Kitchen,Tea,451.9
+2025-07-21,Hell's Kitchen,Tea,452.79
+2025-07-22,Hell's Kitchen,Tea,453.68
+2025-07-23,Hell's Kitchen,Tea,454.57
+2025-07-24,Hell's Kitchen,Tea,455.46
+2025-07-25,Hell's Kitchen,Tea,456.35
+2025-07-26,Hell's Kitchen,Tea,457.24
+2025-07-27,Hell's Kitchen,Tea,458.13
+2025-07-28,Hell's Kitchen,Tea,459.02
+2025-07-29,Hell's Kitchen,Tea,459.91
+2025-07-30,Hell's Kitchen,Tea,460.8
+2025-07-01,Lower Manhattan,Bakery,232.23
+2025-07-02,Lower Manhattan,Bakery,232.99
+2025-07-03,Lower Manhattan,Bakery,233.76
+2025-07-04,Lower Manhattan,Bakery,234.52
+2025-07-05,Lower Manhattan,Bakery,235.29
+2025-07-06,Lower Manhattan,Bakery,236.06
+2025-07-07,Lower Manhattan,Bakery,236.82
+2025-07-08,Lower Manhattan,Bakery,237.59
+2025-07-09,Lower Manhattan,Bakery,238.36
+2025-07-10,Lower Manhattan,Bakery,239.12
+2025-07-11,Lower Manhattan,Bakery,239.89
+2025-07-12,Lower Manhattan,Bakery,240.65
+2025-07-13,Lower Manhattan,Bakery,241.42
+2025-07-14,Lower Manhattan,Bakery,242.19
+2025-07-15,Lower Manhattan,Bakery,242.95
+2025-07-16,Lower Manhattan,Bakery,243.72
+2025-07-17,Lower Manhattan,Bakery,244.49
+2025-07-18,Lower Manhattan,Bakery,245.25
+2025-07-19,Lower Manhattan,Bakery,246.02
+2025-07-20,Lower Manhattan,Bakery,246.78
+2025-07-21,Lower Manhattan,Bakery,247.55
+2025-07-22,Lower Manhattan,Bakery,248.32
+2025-07-23,Lower Manhattan,Bakery,249.08
+2025-07-24,Lower Manhattan,Bakery,249.85
+2025-07-25,Lower Manhattan,Bakery,250.62
+2025-07-26,Lower Manhattan,Bakery,251.38
+2025-07-27,Lower Manhattan,Bakery,252.15
+2025-07-28,Lower Manhattan,Bakery,252.91
+2025-07-29,Lower Manhattan,Bakery,253.68
+2025-07-30,Lower Manhattan,Bakery,254.45
+2025-07-01,Lower Manhattan,Coffee,748.46
+2025-07-02,Lower Manhattan,Coffee,750.86
+2025-07-03,Lower Manhattan,Coffee,753.26
+2025-07-04,Lower Manhattan,Coffee,755.66
+2025-07-05,Lower Manhattan,Coffee,758.06
+2025-07-06,Lower Manhattan,Coffee,760.46
+2025-07-07,Lower Manhattan,Coffee,762.86
+2025-07-08,Lower Manhattan,Coffee,765.26
+2025-07-09,Lower Manhattan,Coffee,767.66
+2025-07-10,Lower Manhattan,Coffee,770.06
+2025-07-11,Lower Manhattan,Coffee,772.46
+2025-07-12,Lower Manhattan,Coffee,774.86
+2025-07-13,Lower Manhattan,Coffee,777.26
+2025-07-14,Lower Manhattan,Coffee,779.66
+2025-07-15,Lower Manhattan,Coffee,782.06
+2025-07-16,Lower Manhattan,Coffee,784.46
+2025-07-17,Lower Manhattan,Coffee,786.86
+2025-07-18,Lower Manhattan,Coffee,789.26
+2025-07-19,Lower Manhattan,Coffee,791.66
+2025-07-20,Lower Manhattan,Coffee,794.07
+2025-07-21,Lower Manhattan,Coffee,796.47
+2025-07-22,Lower Manhattan,Coffee,798.87
+2025-07-23,Lower Manhattan,Coffee,801.27
+2025-07-24,Lower Manhattan,Coffee,803.67
+2025-07-25,Lower Manhattan,Coffee,806.07
+2025-07-26,Lower Manhattan,Coffee,808.47
+2025-07-27,Lower Manhattan,Coffee,810.87
+2025-07-28,Lower Manhattan,Coffee,813.27
+2025-07-29,Lower Manhattan,Coffee,815.67
+2025-07-30,Lower Manhattan,Coffee,818.07
+2025-07-01,Lower Manhattan,Drinking Chocolate,185.55
+2025-07-02,Lower Manhattan,Drinking Chocolate,186.23
+2025-07-03,Lower Manhattan,Drinking Chocolate,186.9
+2025-07-04,Lower Manhattan,Drinking Chocolate,187.57
+2025-07-05,Lower Manhattan,Drinking Chocolate,188.25
+2025-07-06,Lower Manhattan,Drinking Chocolate,188.92
+2025-07-07,Lower Manhattan,Drinking Chocolate,189.59
+2025-07-08,Lower Manhattan,Drinking Chocolate,190.27
+2025-07-09,Lower Manhattan,Drinking Chocolate,190.94
+2025-07-10,Lower Manhattan,Drinking Chocolate,191.61
+2025-07-11,Lower Manhattan,Drinking Chocolate,192.29
+2025-07-12,Lower Manhattan,Drinking Chocolate,192.96
+2025-07-13,Lower Manhattan,Drinking Chocolate,193.64
+2025-07-14,Lower Manhattan,Drinking Chocolate,194.31
+2025-07-15,Lower Manhattan,Drinking Chocolate,194.98
+2025-07-16,Lower Manhattan,Drinking Chocolate,195.66
+2025-07-17,Lower Manhattan,Drinking Chocolate,196.33
+2025-07-18,Lower Manhattan,Drinking Chocolate,197.0
+2025-07-19,Lower Manhattan,Drinking Chocolate,197.68
+2025-07-20,Lower Manhattan,Drinking Chocolate,198.35
+2025-07-21,Lower Manhattan,Drinking Chocolate,199.02
+2025-07-22,Lower Manhattan,Drinking Chocolate,199.7
+2025-07-23,Lower Manhattan,Drinking Chocolate,200.37
+2025-07-24,Lower Manhattan,Drinking Chocolate,201.04
+2025-07-25,Lower Manhattan,Drinking Chocolate,201.72
+2025-07-26,Lower Manhattan,Drinking Chocolate,202.39
+2025-07-27,Lower Manhattan,Drinking Chocolate,203.06
+2025-07-28,Lower Manhattan,Drinking Chocolate,203.74
+2025-07-29,Lower Manhattan,Drinking Chocolate,204.41
+2025-07-30,Lower Manhattan,Drinking Chocolate,205.08
+2025-07-01,Lower Manhattan,Other,199.27
+2025-07-02,Lower Manhattan,Other,200.36
+2025-07-03,Lower Manhattan,Other,201.45
+2025-07-04,Lower Manhattan,Other,202.54
+2025-07-05,Lower Manhattan,Other,203.63
+2025-07-06,Lower Manhattan,Other,204.72
+2025-07-07,Lower Manhattan,Other,205.81
+2025-07-08,Lower Manhattan,Other,206.9
+2025-07-09,Lower Manhattan,Other,207.99
+2025-07-10,Lower Manhattan,Other,209.08
+2025-07-11,Lower Manhattan,Other,210.17
+2025-07-12,Lower Manhattan,Other,211.26
+2025-07-13,Lower Manhattan,Other,212.35
+2025-07-14,Lower Manhattan,Other,213.44
+2025-07-15,Lower Manhattan,Other,214.53
+2025-07-16,Lower Manhattan,Other,215.62
+2025-07-17,Lower Manhattan,Other,216.71
+2025-07-18,Lower Manhattan,Other,217.8
+2025-07-19,Lower Manhattan,Other,218.89
+2025-07-20,Lower Manhattan,Other,219.98
+2025-07-21,Lower Manhattan,Other,221.07
+2025-07-22,Lower Manhattan,Other,222.16
+2025-07-23,Lower Manhattan,Other,223.25
+2025-07-24,Lower Manhattan,Other,224.34
+2025-07-25,Lower Manhattan,Other,225.43
+2025-07-26,Lower Manhattan,Other,226.52
+2025-07-27,Lower Manhattan,Other,227.62
+2025-07-28,Lower Manhattan,Other,228.71
+2025-07-29,Lower Manhattan,Other,229.8
+2025-07-30,Lower Manhattan,Other,230.89
+2025-07-01,Lower Manhattan,Tea,525.19
+2025-07-02,Lower Manhattan,Tea,526.97
+2025-07-03,Lower Manhattan,Tea,528.75
+2025-07-04,Lower Manhattan,Tea,530.53
+2025-07-05,Lower Manhattan,Tea,532.31
+2025-07-06,Lower Manhattan,Tea,534.09
+2025-07-07,Lower Manhattan,Tea,535.87
+2025-07-08,Lower Manhattan,Tea,537.65
+2025-07-09,Lower Manhattan,Tea,539.43
+2025-07-10,Lower Manhattan,Tea,541.21
+2025-07-11,Lower Manhattan,Tea,542.99
+2025-07-12,Lower Manhattan,Tea,544.77
+2025-07-13,Lower Manhattan,Tea,546.55
+2025-07-14,Lower Manhattan,Tea,548.33
+2025-07-15,Lower Manhattan,Tea,550.11
+2025-07-16,Lower Manhattan,Tea,551.89
+2025-07-17,Lower Manhattan,Tea,553.67
+2025-07-18,Lower Manhattan,Tea,555.45
+2025-07-19,Lower Manhattan,Tea,557.22
+2025-07-20,Lower Manhattan,Tea,559.0
+2025-07-21,Lower Manhattan,Tea,560.78
+2025-07-22,Lower Manhattan,Tea,562.56
+2025-07-23,Lower Manhattan,Tea,564.34
+2025-07-24,Lower Manhattan,Tea,566.12
+2025-07-25,Lower Manhattan,Tea,567.9
+2025-07-26,Lower Manhattan,Tea,569.68
+2025-07-27,Lower Manhattan,Tea,571.46
+2025-07-28,Lower Manhattan,Tea,573.24
+2025-07-29,Lower Manhattan,Tea,575.02
+2025-07-30,Lower Manhattan,Tea,576.8
