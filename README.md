@@ -7,6 +7,7 @@
 ![statsmodels](https://img.shields.io/badge/statsmodels-Holt%20%7C%20ARIMA-4B8BBE)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-Gradient%20Boosting-F7931E?logo=scikitlearn&logoColor=white)
 ![Plotly](https://img.shields.io/badge/Plotly-Charts-3F4F75?logo=plotly&logoColor=white)
+**Live app:** [Open the Streamlit dashboard](https://gautam-kumar-7590-afficionado-coffee-demand-forecast-app-tbvc5k.streamlit.app/)
 
 ## Overview
 
